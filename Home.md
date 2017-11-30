@@ -21,3 +21,5 @@ Save your new window as 'Hello World.py'. Note the .py at the end of the file na
 Enter the following text into the script window:
 
 > print 'Hello World!'
+
+Select Run -> Run Module or press the F5 key to run your script
