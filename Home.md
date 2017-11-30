@@ -16,7 +16,7 @@ Once installed, go to the start menu and open 'IDLE (Python GUI)'
 
 Select File -> New Window
 
-Save your script as 'Hello World.py'
+Save your new window as 'Hello World.py'. Note the .py at the end of the file name. This indicates that this file is a python script.
 
 Enter the following text into the script window:
 
