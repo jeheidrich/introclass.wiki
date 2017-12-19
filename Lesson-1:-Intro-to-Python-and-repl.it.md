@@ -15,3 +15,5 @@ In the scripting window, enter the following text:
 `print("Hello World!")`
 
 Once entered, press the "Run" button at the top of the page. Do you see anything in the output console?
+
+The 'print' function takes whatever text is between the parentheses and prints it out to the console. Can you alter your script to have it print your name?
