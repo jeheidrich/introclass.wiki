@@ -1,0 +1,17 @@
+Python is a high-level scripting language for general purpose programming.
+
+Notable organizations that use Python: Google, Wikipedia, Yahoo!, CERN, NASA
+
+## Our first Python script
+
+Navigate to the site below:
+
+[Replit Python](https://repl.it/languages/python)
+
+On the left hand side of the page, you'll see your scripting window. This is where we'll be writing and running Python code. On the right side, you'll see the output console. When running your script, any output or messages from the script will be displayed in this output console.
+
+In the scripting window, enter the following text:
+
+`print("Hello World!")`
+
+Once entered, press the "Run" button at the top of the page. Do you see anything in the output console?
