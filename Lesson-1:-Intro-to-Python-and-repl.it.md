@@ -16,4 +16,18 @@ In the scripting window, enter the following text:
 
 Once entered, press the "Run" button at the top of the page. Do you see anything in the output console?
 
-The 'print' function takes whatever text is between the parentheses and prints it out to the console. Can you alter your script to have it print your name?
+The 'print' function takes whatever text is between the parentheses and prints it out to the console. Can you change your script to have it print your name?
+
+## Our first variable
+
+A variable is a way to store information to make it easier to access or manipulate in the future. In Python, variables are defined using the equal sign:
+
+`x = "Hello World!"`
+
+Now the text "Hello World!" is stored in the variable x. Because of that, whenever we want to use the text "Hello World!" we can use x instead. Let's try that using the print function:
+
+`x = "Hello World!"`
+
+`print(x)`
+
+As expected, we see "Hello World!" print to the console
