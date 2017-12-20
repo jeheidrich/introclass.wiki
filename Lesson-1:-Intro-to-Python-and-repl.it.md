@@ -41,44 +41,6 @@ The '+' can also be used to connect text together, as in the example below:
 ### 2.2. Exercise
 Can you print the sum total (addition) of all numbers from 1 to 10?
 
-### 2.3. Comparator operations
-Comparator operations are used to compare numbers or data, and all of them are evaluated as either True or False. Some of these comparators are listed below:
-
-The '==' checks to see if the two values are equal to each other
-```
-3 == 3 # This evaluates as True because 3 is equal to 3
-3 == 4 # This evaluates as False because 3 is not equal to 4
-```
-The '>' checks to see if the left value is greater than the right value
-```
-4 > 3 # This evaluates as True because 4 is greater than 3
-4 > 5 # This evaluates as False because 4 is not greater than 5
-```
-The '<' checks to see if the left value is less than the right value
-```
-4 < 5 # This evaluates as True because 4 is less than 5
-4 < 3 # This evaluates as False because 4 is not less than 3
-```
-The '>=' checks to see if the left value is greater than or equal to the right value
-```
-4 > 4 # This evaluates as False because 4 is not greater than 4
-4 >= 4 # This evaluates as True because 4 is greater than or equal to 4
-```
-
-The '>=' checks to see if the left value is less than or equal to the right value
-```
-4 < 4 # This evaluates as False because 4 is not less than 4
-4 <= 4 # This evaluates as True because 4 is less than or equal to 4
-```
-
-Finally, the 'not' operator reverses a comparator, for instance:
-```
-2 == 2 # This evaluates to True because 2 is equal to 2
-not 2 == 2 # This evaluates as False because the 'not' operator switches the True to False
-```
-
-## 2.4. Exercise
-
 ## 3. Data types
 Sometimes we want to display more than just a number, we want to have some text to describe it. Let's say we want the text "Total:" to print in front of our sum. Let's try runing the code below:
 `print("Total: " + (1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10))`
@@ -158,9 +120,50 @@ Running this code you'll see that the text "Please enter a number: " is displaye
 ### 5.1. Exercise
 Prompt the user to enter a number, double that number (multiply it by two), and then print out the result. One thing to be aware of is that the data from the raw_input() function is a __string__ so in order to use mathematical operations you'll have to cast the input to a number (see Section 3).
 
-### 6. Logical Operators
-Now that we have user input we need to be able to check to see what the user entered and act accordingly. In order to do that we'll use what's called an __if statement__:
+### 6. Comparator operations
+Comparator operations are used to compare numbers or data, and all of them are evaluated as either True or False. Some of these comparators are listed below:
+
+The '==' checks to see if the two values are equal to each other
+```
+3 == 3 # This evaluates as True because 3 is equal to 3
+3 == 4 # This evaluates as False because 3 is not equal to 4
+```
+The '>' checks to see if the left value is greater than the right value
+```
+4 > 3 # This evaluates as True because 4 is greater than 3
+4 > 5 # This evaluates as False because 4 is not greater than 5
+```
+The '<' checks to see if the left value is less than the right value
+```
+4 < 5 # This evaluates as True because 4 is less than 5
+4 < 3 # This evaluates as False because 4 is not less than 3
+```
+The '>=' checks to see if the left value is greater than or equal to the right value
+```
+4 > 4 # This evaluates as False because 4 is not greater than 4
+4 >= 4 # This evaluates as True because 4 is greater than or equal to 4
+```
+
+The '>=' checks to see if the left value is less than or equal to the right value
+```
+4 < 4 # This evaluates as False because 4 is not less than 4
+4 <= 4 # This evaluates as True because 4 is less than or equal to 4
+```
+
+Finally, the 'not' operator reverses a comparator, for instance:
+```
+2 == 2 # This evaluates to True because 2 is equal to 2
+not 2 == 2 # This evaluates as False because the 'not' operator switches the True to False
+```
+
+Try printing a few of the above statements to get a feel for how these operators work.
+
+## 6.1. Exercise
+Prompt the user to enter the number 10. Print out whether or not the user input is equal to 10. Test your script by entering '10' and also entering '5'. Does the script show the correct output?
+
+### 7. Logical Operators
+Now that we have user input and comparators we can use these to check the user input and change the behavior of our script. In order to do that we'll use what's called an __if statement__:
 
 ```
 if user_input == 
-
+```
