@@ -41,25 +41,43 @@ The '+' can also be used to connect text together, as in the example below:
 ### 2.2. Exercise
 Can you print the sum total (addition) of all numbers from 1 to 10?
 
-## 2.3. Comparator operations
+### 2.3. Comparator operations
 Comparator operations are used to compare numbers or data, and all of them are evaluated as either True or False. Some of these comparators are listed below:
 
+The '==' checks to see if the two values are equal to each other
 ```
-# The '==' checks to see if the two values are equal to each other
 3 == 3 # This evaluates as True because 3 is equal to 3
 3 == 4 # This evaluates as False because 3 is not equal to 4
-# The '>' checks to see if the left value is greater than the right value
+```
+The '>' checks to see if the left value is greater than the right value
+```
 4 > 3 # This evaluates as True because 4 is greater than 3
 4 > 5 # This evaluates as False because 4 is not greater than 5
-# The '<' checks to see if the left value is less than the right value
+```
+The '<' checks to see if the left value is less than the right value
+```
 4 < 5 # This evaluates as True because 4 is less than 5
 4 < 3 # This evaluates as False because 4 is not less than 3
-# The '>=' checks to see if the left value is greater than or equal to the right value
+```
+The '>=' checks to see if the left value is greater than or equal to the right value
+```
 4 > 4 # This evaluates as False because 4 is not greater than 4
-4 >= 4 # This evaluates at True because 4 is greater than or equal to 4
+4 >= 4 # This evaluates as True because 4 is greater than or equal to 4
 ```
 
+The '>=' checks to see if the left value is less than or equal to the right value
+```
+4 < 4 # This evaluates as False because 4 is not less than 4
+4 <= 4 # This evaluates as True because 4 is less than or equal to 4
+```
 
+Finally, the 'not' operator reverses a comparator, for instance:
+```
+2 == 2 # This evaluates to True because 2 is equal to 2
+not 2 == 2 # This evaluates as False because the 'not' operator switches the True to False
+```
+
+## 2.4. Exercise
 
 ## 3. Data types
 Sometimes we want to display more than just a number, we want to have some text to describe it. Let's say we want the text "Total:" to print in front of our sum. Let's try runing the code below:
