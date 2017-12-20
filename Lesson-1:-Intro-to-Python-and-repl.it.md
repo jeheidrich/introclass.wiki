@@ -109,6 +109,14 @@ y = (1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10)
 
 ## 5. User Input
 
+So far we've simply run our scripts as is with no user input, but in reality we're going to want our scripts/programs to be able to take use input from the user. In Python, prompting a user for input looks like the code below:
+
+```
+user_input = raw_input("Please enter a number: ")
+print(user_input)
+```
+
+Running this code you'll see that the text "Please enter a number: " is displayed and the console is waiting for user input. After typing your input and pressing enter, the second line of the script is executed and the input is printed out.
 
 
 
