@@ -33,18 +33,18 @@ print(10 / 2) # Division
 print(2 ** 2) # Exponentiation (raising to a power)
 print(int(10 / 3)) # Return only integer component
 ```
-### 2.1. Exercise
-Can you print the sum total (addition) of all numbers from 1 to 10?
 
 The '+' can also be used to connect text together, as in the example below:
 
 `print("Hello " + "World!")`
 
-Can we use this to print our answer from the exercise? Run the following code:
-`print("Total: " + 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10)`
-What do you see?
+### 2.1. Exercise
+Can you print the sum total (addition) of all numbers from 1 to 10?
 
 ## 3. Data types
+Sometimes we want to display more than just a number, we want to have some text to describe it. Let's say we want the text "Total:" to print in front of our sum. Let's try runing the code below:
+`print("Total: " + (1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10))`
+What do you see?
 
 The code above didn't work because "Total" is a __string__ (text) and the sum is an __integer__ (number). When Python tries to add these two values together it can't combine these two data types and so it raises an error. While Python is very relaxed about data types, it's still important to know the different data types and what they represent. The list below shows some of the basic data types:
 
