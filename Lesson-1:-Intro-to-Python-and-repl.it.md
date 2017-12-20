@@ -2,7 +2,7 @@ Python is a high-level scripting language for general purpose programming.
 
 Notable organizations that use Python: Google, Wikipedia, Yahoo!, CERN, NASA
 
-## Our first Python script
+## 1. Our first Python script
 
 Navigate to the site below:
 
@@ -18,10 +18,10 @@ Once entered, press the "Run" button at the top of the page. Do you see anything
 
 The 'print' function takes whatever text is between the parentheses and prints it out to the console. 
 
-### Exercise
+### 1.1 Exercise
 Can you change your script to have it print your name?
 
-## Basic numeric operations
+## 2. Basic numeric operations
 
 Python supports basic and more complex numeric operations, a few of these are listed below.
 
@@ -33,14 +33,44 @@ print(10 / 2) # Division
 print(2 ** 2) # Exponentiation (raising to a power)
 print(int(10 / 3)) # Return only integer component
 ```
-### Exercise
+### 2.1. Exercise
 Can you print the sum total (addition) of all numbers from 1 to 10?
 
-Run the following code:
+The '+' can also be used to connect text together, as in the example below:
+
+`print("Hello " + "World!")`
+
+Can we use this to print our answer from the exercise? Run the following code:
 `print("Total: " + 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10)`
 What do you see?
 
-## Our first variable
+## 3. Data types
+
+The code above didn't work because "Total" is a __string__ (text) and the sum is an __integer__ (number). When Python tries to add these two values together it can't combine these two data types and so it raises an error. While Python is very relaxed about data types, it's still important to know the different data types and what they represent. The list below shows some of the basic data types:
+
+```
+x = "Hello World!" # x is a string
+x = 'Hello World!' # x is also a string, Python can handle both single and double quotes
+x = 1 # x is an integer
+x = 1.0 # x is a floating point number
+x = True # x is a boolean (True/False)
+```
+
+We saw above in the numeric operations the int() function, which converts data into the __integer__ type. In programming, this conversion is called 'casting'. Similar functions exist for different data types:
+
+```
+str()   # Cast data to the string type
+int()   # Cast data to the integer type
+float() # Cast data to the floating point type
+bool()  # Cast data to the boolean type
+```
+Knowing this, we can alter our code from above:
+
+`print("Total: " + str(1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10))`
+
+What do you see now as your output? This code converts the sum to a __string__ and then combines it with the "Total: " string to give us our output.
+
+## 4. Variables
 
 A variable is a way to store information to make it easier to access or manipulate in the future. In Python, variables are defined using the equal sign:
 
@@ -52,17 +82,33 @@ Now the text "Hello World!" is stored in the variable x. Because of that, whenev
 
 `print(x)`
 
-As expected, we see "Hello World!" print to the console.
-
-## Data types
-
-So far, we've been working with the text "Hello World!". In Python, this text is called a 'string'. While Python is very relaxed about data types, it's still important to know the different data types and what they represent. The list below shows some of the basic data types:
+As expected, we see "Hello World!" print to the console. Variables can store any data types, for example:
 
 ```
-x = "Hello World!" # x is a string
-x = 'Hello World!' # x is also a string, Python can handle both single and double quotes
-x = 1 # x is an integer
-x = 1.0 # x is a floating point number
-x = True # x is a boolean (True/False)
+x = "Test Text"
+x = 1.0
+x = 10 + 5
+x = False
 ```
+
+Variables can be used exactly the same as the value they store. In the following code, what do we expect to see printed out?
+
+```
+x = 10
+print(x + 5)
+```
+
+### 4.1. Exercise
+
+Given the code below and everything we've learned so far, can you have your script output the text "Total : 55"
+
+```
+x = "Total : "
+y = (1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10)
+```
+
+## 5. User Input
+
+
+
 
