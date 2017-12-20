@@ -18,6 +18,10 @@ Once entered, press the "Run" button at the top of the page. Do you see anything
 
 The 'print' function takes whatever text is between the parentheses and prints it out to the console. Can you change your script to have it print your name?
 
+## Data types
+
+Data types 
+
 ## Our first variable
 
 A variable is a way to store information to make it easier to access or manipulate in the future. In Python, variables are defined using the equal sign:
