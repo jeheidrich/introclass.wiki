@@ -23,6 +23,8 @@ Can you change your script to have it print your name?
 
 ## Basic numeric operations
 
+Python supports basic and more complex numeric operations, a few of these are listed below.
+
 ```
 print(1 + 1)  # Addition
 print(1 - 1)  # Subtraction
@@ -31,6 +33,12 @@ print(10 / 2) # Division
 print(2 ** 2) # Exponentiation (raising to a power)
 print(int(10 / 3)) # Return only integer component
 ```
+### Exercise
+Can you print the sum total (addition) of all numbers from 1 to 10?
+
+Run the following code:
+`print("Total: " + 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10)`
+What do you see?
 
 ## Our first variable
 
