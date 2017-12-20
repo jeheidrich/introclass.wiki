@@ -165,5 +165,9 @@ Prompt the user to enter the number 10. Print out whether or not the user input 
 Now that we have user input and comparators we can use these to check the user input and change the behavior of our script. In order to do that we'll use what's called an __if statement__:
 
 ```
-if user_input == 
+user_input = raw_input("Please enter the number 10: ")
+if user_input == '10':
+    print("Correct Input")
+else:
+    print("Incorrect Input")
 ```
