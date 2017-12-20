@@ -18,10 +18,6 @@ Once entered, press the "Run" button at the top of the page. Do you see anything
 
 The 'print' function takes whatever text is between the parentheses and prints it out to the console. Can you change your script to have it print your name?
 
-## Data types
-
-Data types 
-
 ## Our first variable
 
 A variable is a way to store information to make it easier to access or manipulate in the future. In Python, variables are defined using the equal sign:
@@ -34,4 +30,14 @@ Now the text "Hello World!" is stored in the variable x. Because of that, whenev
 
 `print(x)`
 
-As expected, we see "Hello World!" print to the console
+As expected, we see "Hello World!" print to the console.
+
+## Data types
+
+So far, we've been working with the text "Hello World!". In Python, this text is called a 'string'. While Python is very relaxed about data types, it's still important to know the different data types and what they represent. The list below shows some of the basic data types:
+
+`x = "Hello World!" # x is a string`
+
+`x = 1 # x is an integer`
+
+`x = 1.0 # x is a floating point number`
