@@ -99,7 +99,6 @@ print(x + 5)
 ```
 
 ### 4.1. Exercise
-
 Given the code below and everything we've learned so far, can you have your script output the text "Total : 55"
 
 ```
@@ -118,5 +117,7 @@ print(user_input)
 
 Running this code you'll see that the text "Please enter a number: " is displayed and the console is waiting for user input. After typing your input and pressing enter, the second line of the script is executed and the input is printed out.
 
+### 5.1. Exercise
+Prompt the user to enter a number, double that number (multiply it by two), and then print out the result. One thing to be aware of is that the data from the raw_input() function is a __string__ so in order to use mathematical operations you'll have to cast the input to a number (see Section 3).
 
 
