@@ -171,3 +171,16 @@ if user_input == '10':
 else:
     print("Incorrect Input")
 ```
+
+In this case, the if statement checks to see if the value of 'user_input' is equal to '10'. If that's True, it prints 'Correct Input'. If not, it prints 'Incorrect Input'. 
+
+Note the colons at the end of the 'if' line and the 'else' line. These are tell Python that the next lines are part of the 'if' or 'else' statements. The indentations also indicate that the indented lines are part of the 'if' or 'else' statement that contains them. An example of this code being incorrectly formatted is:
+
+```
+user_input = raw_input("Please enter the number 10: ")
+if user_input == '10':
+print("Correct Input")
+else:
+print("Incorrect Input")
+```
+
