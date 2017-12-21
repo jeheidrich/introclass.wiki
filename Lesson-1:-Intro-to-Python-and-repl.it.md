@@ -184,3 +184,7 @@ else:
 print("Incorrect Input")
 ```
 
+Running this code will cause an error.
+
+### 7.1. Exercise
+Prompt the user to enter a number greater than 10. Add an 'if' statement to check that the number entered is actually greater than 10. Create output messages for the cases where the input number is greater than 10 and not greater than 10.
