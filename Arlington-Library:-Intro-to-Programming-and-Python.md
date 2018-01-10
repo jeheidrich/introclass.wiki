@@ -21,7 +21,7 @@ The 'print' function takes whatever text is between the parentheses and prints i
 ### 1.1 Exercise
 Can you change your script to have it print your name? Make sure to note the quotation marks around the text 'Hello World!' in the example above.
 
-### 1.2. Tic Tac Toe board
+### 1.2. Tic-Tac-Toe board
 
 Now that we can print to our console we display a tic tac toe board. For that we'll print 5 lines:
 
@@ -138,7 +138,22 @@ Running this code you'll see that the text "Please enter a number: " is displaye
 ### 5.1. Exercise
 Prompt the user to enter a number, double that number (multiply it by two), and then print out the result. One thing to be aware of is that the data from the raw_input() function is a __string__ so in order to use mathematical operations you'll have to cast the input to a number (see Section 3).
 
-### 6. Comparator operations
+### 5.2. Tic-Tac-Toe user entry
+Now that we can take user input, we can re-visit our Tic-Tac-Toe board. Previously we had our board displayed, but now we can add a prompt for the user to enter a move:
+
+```
+print("1|2|3")
+print("-----")
+print("4|5|6")
+print("-----")
+print("7|8|9")
+
+user_input = raw_input("Select a number to place your move: ")
+```
+
+Currently this input doesn't have any effect on the program, but we're one step closer to a working tic-tac-toe program!
+
+## 6. Comparator operations
 Comparator operations are used to compare numbers or data, and all of them are evaluated as either True or False. Some of these comparators are listed below:
 
 The '==' checks to see if the two values are equal to each other
