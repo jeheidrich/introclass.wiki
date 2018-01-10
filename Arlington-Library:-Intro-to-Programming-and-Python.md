@@ -148,7 +148,7 @@ print("4|5|6")
 print("-----")
 print("7|8|9")
 
-user_input = raw_input("Select a number to place your move: ")
+user_input = raw_input("Enter a number to place your move: ")
 ```
 
 Currently this input doesn't have any effect on the program, but we're one step closer to a working tic-tac-toe program!
@@ -231,4 +231,46 @@ The 'else' statement runs if the 'if' statement is not met. In the code above, t
 ### 7.1. Exercise
 Prompt the user to enter a number greater than 10. Add an 'if' statement to check that the number entered is actually greater than 10. Print output messages for the cases where the input number is greater than 10 and not greater than 10.
 
+### 7.2. Logical Operators Continued
+The 'if' statement allows us to check if a certain condition is true and have the correct code run accordingly, but what if we want to check multiple conditions at the same time? The most basic way would be to have two 'if' statements:
+
+```
+if 1 == 1:
+    if 2 == 2:
+        print("Both True")
+```
+This is useful but can be hard to follow, especially if checking more than a couple conditions. To help us, Python has additional operators that we can use, specifically the 'and' and 'or' operators.
+
+The 'and' operator checks multiple conditions and evaluates as true only if all of the conditions are true, for example:
+
+```
+if 1 == 1 and 2 == 2:
+    print("Both True") # Because 1 equals 1 and 2 equals 2, this statement will print
+
+if 1 == 1 and 2 == 3:
+    print("Both True") # Because 1 equals 1 but 2 does not equal 3, this statement will not print
+```
+
+If both 'a' and 'b' equal True, the program will print the text 'Both True'. However, if either 'a' or 'b' do not equal true, the print function will not be called. The 'and' function can be changed as many times as needed, and will evaluate as long as all checks evaluate to True.
+
+```
+if a == True and b == True and c == True and d == True:
+    print("All True")
+```
+
+The 'or' operator is used in the same way but it evaluates as true if any of it's conditions are true.
+
+```
+if 1 == 1 or 2 == 2:
+    print("One True") # Because 1 equals 1 and 2 equals 2, this statement will print
+
+if 1 == 1 or 2 == 3:
+    print("One True") # Because 1 equals 1, this statement will print because only one of the conditions need to be true
+
+if 1 == 2 or 2 == 3:
+    print("One True") # Because neither 1 equals 2 not 2 equals 3, this statement will not print
+```
+
+### 7.3 Exercise
+Prompt the user for two inputs (you'll need two variables for this). For the first input, prompt them to enter '10'. For the second input, prompt them to enter '5'. Add logic to your program to print 'Both inputs correct' if the user enters the correct input for both, and to print 'At least one input correct' if the user enters one correct input.
 
