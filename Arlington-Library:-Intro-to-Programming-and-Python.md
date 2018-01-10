@@ -199,7 +199,7 @@ Now that we have user input and comparators we can use these to check the user i
 
 ```
 user_input = raw_input("Please enter the number 10: ")
-if user_input == '10':
+if user_input == "10":
     print("Correct Input")
 ```
 
@@ -209,7 +209,7 @@ Note the colons at the end of the 'if' line. This is to tell Python that the nex
 
 ```
 user_input = raw_input("Please enter the number 10: ")
-if user_input == '10':
+if user_input == "10":
 print("Correct Input")
 ```
 
@@ -219,7 +219,7 @@ The 'if' statement also has a counterpart called the 'else' statement, an exampl
 
 ```
 user_input = raw_input("Please enter the number 10: ")
-if user_input == '10':
+if user_input == "10":
     print("Correct Input")
 else:
     print("Incorrect Input")
@@ -271,6 +271,22 @@ if 1 == 2 or 2 == 3:
     print("One True") # Because neither 1 equals 2 not 2 equals 3, this statement will not print
 ```
 
-### 7.3 Exercise
+### 7.3. Exercise
 Prompt the user for two inputs (you'll need two variables for this). For the first input, prompt them to enter '10'. For the second input, prompt them to enter '5'. Add logic to your program to print 'Both inputs correct' if the user enters the correct input for both, and to print 'At least one input correct' if the user enters one correct input.
 
+### 7.4. Tic-Tac-Toe input checks
+Once again we can re-visit our Tic-Tac-Toe game and add to it. Last time we took input from the user, now we can check if it's valid.
+
+```
+print("1|2|3")
+print("-----")
+print("4|5|6")
+print("-----")
+print("7|8|9")
+
+user_input = raw_input("Enter a number to place your move: ")
+
+if user_input == "1" or user_input == "2" or user_input == "3":
+    print("First Row")
+```
+## 8. Lists 
