@@ -21,6 +21,20 @@ The 'print' function takes whatever text is between the parentheses and prints i
 ### 1.1 Exercise
 Can you change your script to have it print your name? Make sure to note the quotation marks around the text 'Hello World!' in the example above.
 
+### 1.2. Tic Tac Toe board
+
+Now that we can print to our console we display a tic tac toe board. For that we'll print 5 lines:
+
+```
+print("1|2|3")
+print("-----")
+print("4|5|6")
+print("-----")
+print("7|8|9")
+```
+
+Try running the lines of code above. What do you see? As we progress through the tic tac toe code we'll be adding to this code, but you can delete it for now in your scripting window.
+
 ## 2. Basic operations
 ### 2.1. Numerical operations
 Python supports basic and more complex numeric operations, a few of these are listed below as examples.
@@ -201,4 +215,5 @@ The 'else' statement runs if the 'if' statement is not met. In the code above, t
 
 ### 7.1. Exercise
 Prompt the user to enter a number greater than 10. Add an 'if' statement to check that the number entered is actually greater than 10. Print output messages for the cases where the input number is greater than 10 and not greater than 10.
+
 
