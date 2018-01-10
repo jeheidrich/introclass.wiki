@@ -1,6 +1,6 @@
 Python is a high-level scripting language for general purpose programming.
 
-Notable organizations that use Python: Google, Wikipedia, Yahoo!, CERN, NASA
+Notable organizations that use Python: Google, Wikipedia, Yahoo!, CERN, NASA. The lessons below will start from the very beginning of computer programming and walk step by step through some basic programming concepts while giving students the knowledge needed to create a basic program, in this case a simple Tic Tac Toe game.
 
 ## 1. Our first Python script
 
@@ -16,14 +16,14 @@ In the scripting window, enter the following text:
 
 Once entered, press the "Run" button at the top of the page. Do you see anything in the output console?
 
-The 'print' function takes whatever text is between the parentheses and prints it out to the console. 
+The 'print' function takes whatever text is between the parentheses and prints it out to the console. Displaying information to the console is the most basic way of giving information to a user. It is also very useful when programming to be able to see what your code is doing at different steps in the program.
 
 ### 1.1 Exercise
-Can you change your script to have it print your name?
+Can you change your script to have it print your name? Make sure to note the quotation marks around the text 'Hello World!' in the example above.
 
 ## 2. Basic operations
 ### 2.1. Numerical operations
-Python supports basic and more complex numeric operations, a few of these are listed below.
+Python supports basic and more complex numeric operations, a few of these are listed below as examples.
 
 ```
 print(1 + 1)  # Addition
@@ -33,20 +33,23 @@ print(10 / 2) # Division
 print(2 ** 2) # Exponentiation (raising to a power)
 print(int(10 / 3)) # Return only integer component
 ```
+Notice here when using the print function that we're not using quotation marks. That's because, rather that Python treating '1 + 1' as text, we want it to treat it as code and evaluate it. 
 
 The '+' can also be used to connect text together, as in the example below:
 
 `print("Hello " + "World!")`
 
+The plus sign tells Python to connect the two individual pieces of text into one piece, and then the 'print' function prints that combined text to the console.
+
 ### 2.2. Exercise
 Can you print the sum total (addition) of all numbers from 1 to 10?
 
 ## 3. Data types
-Sometimes we want to display more than just a number, we want to have some text to describe it. Let's say we want the text "Total:" to print in front of our sum. Let's try runing the code below:
+Sometimes we want to display more than just a number, we want to have some text to describe it. Let's say we want the text "Total:" to print in front of our sum. Let's try running the code below:
 `print("Total: " + (1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10))`
 What do you see?
 
-The code above didn't work because "Total" is a __string__ (text) and the sum is an __integer__ (number). When Python tries to add these two values together it can't combine these two data types and so it raises an error. While Python is very relaxed about data types, it's still important to know the different data types and what they represent. The list below shows some of the basic data types:
+The code above didn't work because the text "Total" is a different data type than the number 55. "Total" is a __string__ (text) and 55 is an __integer__ (number). When Python tries to add these two values together it can't combine these two data types and so it raises an error. While Python is very relaxed about data types, it's still important to know the different data types and what they represent. The list below shows some of the basic data types:
 
 ```
 x = "Hello World!" # x is a string
@@ -56,7 +59,7 @@ x = 1.0 # x is a floating point number
 x = True # x is a boolean (True/False)
 ```
 
-We saw above in the numeric operations the int() function, which converts data into the __integer__ type. In programming, this conversion is called 'casting'. Similar functions exist for different data types:
+We saw above in the numeric operations the int() function, which converts data into the __integer__ type. In programming, this conversion is called 'casting' and it allows us to convert from one data type into another. Similar functions exist for different data types:
 
 ```
 str()   # Cast data to the string type
@@ -68,7 +71,7 @@ Knowing this, we can alter our code from above:
 
 `print("Total: " + str(1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10))`
 
-What do you see now as your output? This code converts the sum to a __string__ and then combines it with the "Total: " string to give us our output.
+What do you see now as your output? This code converts the sum to a __string__ and then combines it with the "Total: " string to give us our output. Since the sum is now a string Python has no problem combining it with the string "Total"
 
 ## 4. Variables
 
@@ -105,6 +108,7 @@ Given the code below and everything we've learned so far, can you have your scri
 x = "Total : "
 y = (1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10)
 ```
+Remember that in order to combine two things they have to be of the same data type, so it may be necessary to convert, or cast your data to a different type.
 
 ## 5. User Input
 
@@ -168,23 +172,33 @@ Now that we have user input and comparators we can use these to check the user i
 user_input = raw_input("Please enter the number 10: ")
 if user_input == '10':
     print("Correct Input")
-else:
-    print("Incorrect Input")
 ```
 
-In this case, the if statement checks to see if the value of 'user_input' is equal to '10'. If that's True, it prints 'Correct Input'. If not, it prints 'Incorrect Input'. 
+In this case, the if statement checks to see if the value of 'user_input' is equal to '10'. If that's True, it runs the code underneath the 'if' statement and prints 'Correct Input'. If not, it executes the code under the 'else' statement and prints 'Incorrect Input'. 
 
-Note the colons at the end of the 'if' line and the 'else' line. These are tell Python that the next lines are part of the 'if' or 'else' statements. The indentations also indicate that the indented lines are part of the 'if' or 'else' statement that contains them. An example of this code being incorrectly formatted is:
+Note the colons at the end of the 'if' line. This is to tell Python that the next lines are part of the 'if' statement. The indentations also indicate that the indented lines are part of the 'if' statement that contains them. An example of this code being incorrectly formatted is:
 
 ```
 user_input = raw_input("Please enter the number 10: ")
 if user_input == '10':
 print("Correct Input")
-else:
-print("Incorrect Input")
 ```
 
-Running this code will cause an error.
+Running this code will cause an error because the 'print' function isn't indented properly.
+
+The 'if' statement also has a counterpart called the 'else' statement, an example of which can be seen below.
+
+```
+user_input = raw_input("Please enter the number 10: ")
+if user_input == '10':
+    print("Correct Input")
+else:
+    print("Incorrect Input")
+```
+Running the code above, what do you see?
+
+The 'else' statement runs if the 'if' statement is not met. In the code above, the user input is checked to see if it equals '10'. If it doesn't, the code under the 'else' statement is run, and the program prints 'Incorrect Input'.
 
 ### 7.1. Exercise
-Prompt the user to enter a number greater than 10. Add an 'if' statement to check that the number entered is actually greater than 10. Create output messages for the cases where the input number is greater than 10 and not greater than 10.
+Prompt the user to enter a number greater than 10. Add an 'if' statement to check that the number entered is actually greater than 10. Print output messages for the cases where the input number is greater than 10 and not greater than 10.
+
