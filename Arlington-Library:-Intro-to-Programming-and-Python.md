@@ -318,7 +318,7 @@ for counter in range(1,6):
     print(counter)
 ```
 
-Running this loop we see that this loop prints the numbers 1 through 5, but why is that? The way the loop functions is it starts at the first value we give, 1 in this case, and assigns that value to the variable we give, 'counter' in this case. Each time the loop happens, 'counter' increases by 1 until it gets to the second value, which is 6 at which point the loop stops. One important thing to note is that in a for loop, it stops 1 number before the second value which is why we the number 5 printed but not the number 6. This isn't very intuitive but it's useful in Python for reasons which we'll talk about later.
+Running this loop we see that this loop prints the numbers 1 through 5, but why is that? The way the loop functions is it starts at the first value we give, 1 in this case, and assigns that value to the variable we give, 'counter' in this case. Each time the loop happens, 'counter' increases by 1 until it gets to the second value, which is 6 at which point the loop stops. One important thing to note is that in a for loop, it stops 1 number before the second value which is why we the number 5 printed but not the number 6. This isn't very intuitive but it's useful in Python for reasons which we'll talk about later. To recap briefly, 'for' loops are for when you want to repeat a section of code a set number of times.
 
 ## 9.1. Exercise
 Earlier in the lesson we added all of the numbers from 1 to 10 and got the number 55. Can you use a for loop to accomplish the same thing? Below is some code to get you started:
@@ -342,7 +342,15 @@ while counter < 6:
     counter = counter + 1
 ```
 
-If you run this code, what do you see?
+If you run this code, what do you see? 
 
+As you can see, this loop does exactly the same thing as our 'for' loop from above. This is a simple version of a 'while' loop, but while loops are versatile because they can loop indefinitely if needed. Let's take a look at the code below:
+
+```
+user_input = ""
+while not user_input == "10":
+    user_input = raw_input("Enter the number 10 to stop the loop: ")
+```
+Run that code and enter a few values that aren't '10' and you'll see that you're prompted over and over to enter the number 10. Now enter the number '10' and you'll see that the loop stops and the program ends. 'While' loops, in contrast to 'for' loops, are for when you want to repeat a section of code an unknown number of times, only stopping when a certain condition is met.
 
 
