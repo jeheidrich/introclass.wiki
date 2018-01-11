@@ -290,3 +290,59 @@ if user_input == "1" or user_input == "2" or user_input == "3":
     print("First Row")
 ```
 ## 8. Lists 
+A list in Python is like a variable, but instead of storing a single value it stores multiple values. Lists are defined using the square brackets as seen below:
+
+`test_list = []`
+
+In this case, since there's nothing inside the square brackets the list is empty. In order for the list to have values, we need to add values when we define it:
+
+`test_list = ['a', 'b', 'c']`
+
+Now we have a list that contains the letters 'a', 'b', and 'c'. To get information out of a list, you simply use the name of the list and the position in the list that we want. One important thing to understand about Python is that when referencing item's in a list, Python starts counting at zero rather than one. This means, to get the first item in our list, we use the code:
+
+`first_item = test_list[0]`
+
+The number 0 in the square brackets indicate that we want the first item in the list. Some additional examples are shown below.
+
+```
+print(test_list[0]) # This will print 'a', because 'a' is the first item in the list
+print(test_list[1]) # This will print 'b', because 'b' is the second item in the list
+print(test_list[2]) # This will print 'c', because 'c' is the third item in the list
+```
+
+## 9. Loops
+Loops are an important part of programming. A loop is a way to run the same section of code multiple times, either a set number of times or until a certain condition is met. The loop that runs a set number of times is called a 'for' loop, and it looks like this:
+
+```
+for counter in range(1,6):
+    print(counter)
+```
+
+Running this loop we see that this loop prints the numbers 1 through 5, but why is that? The way the loop functions is it starts at the first value we give, 1 in this case, and assigns that value to the variable we give, 'counter' in this case. Each time the loop happens, 'counter' increases by 1 until it gets to the second value, which is 6 at which point the loop stops. One important thing to note is that in a for loop, it stops 1 number before the second value which is why we the number 5 printed but not the number 6. This isn't very intuitive but it's useful in Python for reasons which we'll talk about later.
+
+## 9.1. Exercise
+Earlier in the lesson we added all of the numbers from 1 to 10 and got the number 55. Can you use a for loop to accomplish the same thing? Below is some code to get you started:
+
+```
+total = 0
+for counter in range(1,11):
+    # Add your code here
+```
+
+Another snippet of code that should help you is:
+`x = x + 1 # This line of code takes whatever the value of x is and increases it by 1`
+
+## 9.2. While loops
+Similar to a 'for' loop, a 'while' loop repeats a section of code, only a while loop repeats until as certain condition is met. An example of a while loop is:
+
+```
+counter = 1
+while counter < 6:
+    print(counter)
+    counter = counter + 1
+```
+
+If you run this code, what do you see?
+
+
+
