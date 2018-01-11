@@ -330,6 +330,7 @@ for counter in range(1,11):
 ```
 
 Another snippet of code that should help you is:
+
 `x = x + 1 # This line of code takes whatever the value of x is and increases it by 1`
 
 ## 9.2. While loops
