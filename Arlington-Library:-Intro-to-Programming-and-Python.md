@@ -142,6 +142,7 @@ The '==' checks to see if the two values are equal to each other
 ```
 3 == 3 # This evaluates as True because 3 is equal to 3
 3 == 4 # This evaluates as False because 3 is not equal to 4
+x == 2 # This checks to see if the variable x is equal to 3 and evaluates True or False depending on the value of x
 ```
 This also can be used to compare strings to each other:
 ```
