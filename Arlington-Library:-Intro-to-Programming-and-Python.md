@@ -127,7 +127,7 @@ So far we've simply run our scripts as is with no user input, but in reality we'
 
 ```
 user_input = raw_input("Please enter a number: ")
-print(user_input)
+print("The user entered: " + user_input)
 ```
 
 Running this code you'll see that the text "Please enter a number: " is displayed and the console is waiting for user input. After typing your input and pressing enter, the second line of the script is executed and the input is printed out. The variable 'user_input' now contains the text that the user entered.
