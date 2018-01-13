@@ -259,27 +259,6 @@ if 1 == 2 or 2 == 3:
 ### 7.3. Exercise
 Prompt the user for two inputs (you'll need two variables for this). For the first input, prompt them to enter '10'. For the second input, prompt them to enter '5'. Add logic to your program to print 'Both inputs correct' if the user enters the correct input for both, and to print 'At least one input correct' if the user enters one correct input.
 
-## 8. Lists 
-A list in Python is like a variable, but instead of storing a single value it stores multiple values. Lists are defined using the square brackets as seen below:
-
-`test_list = []`
-
-In this case, since there's nothing inside the square brackets the list is empty. In order for the list to have values, we need to add values when we define it:
-
-`test_list = ['a', 'b', 'c']`
-
-Now we have a list that contains the letters 'a', 'b', and 'c'. To get information out of a list, you simply use the name of the list and the position in the list that we want. One important thing to understand about Python is that when referencing item's in a list, Python starts counting at zero rather than one. This means, to get the first item in our list, we use the code:
-
-`first_item = test_list[0]`
-
-The number 0 in the square brackets indicate that we want the first item in the list. Some additional examples are shown below.
-
-```
-print(test_list[0]) # This will print 'a', because 'a' is the first item in the list
-print(test_list[1]) # This will print 'b', because 'b' is the second item in the list
-print(test_list[2]) # This will print 'c', because 'c' is the third item in the list
-```
-
 ## 9. Loops
 Loops are an important part of programming. A loop is a way to run the same section of code multiple times, either a set number of times or until a certain condition is met. The loop that runs a set number of times is called a 'for' loop, and it looks like this:
 
@@ -365,7 +344,7 @@ To make the game a little easier for the user to play multiple times, for the ne
 * Create a 'while' loop that runs until the user enters a quit command
 * Update your user prompt to indicate that the player can now quit with a 'quit' command
 
-### 11.3. Added a scoreboard
+### 11.3. Adding a scoreboard
 Finally, it would be nice if the user could check their record to see how many games they've won, lost, or tied. To do this, we'll have to add a couple more things:
 
 * Initialize the user's scores to zero
@@ -373,4 +352,23 @@ Finally, it would be nice if the user could check their record to see how many g
 * Update your logic for checking the user input to handle the score command being entered and print the user scores
 * Add logic to update the user scores after a game has been played
 
+## 8. Lists 
+A list in Python is like a variable, but instead of storing a single value it stores multiple values. Lists are defined using the square brackets as seen below:
 
+`test_list = []`
+
+In this case, since there's nothing inside the square brackets the list is empty. In order for the list to have values, we need to add values when we define it:
+
+`test_list = ['a', 'b', 'c']`
+
+Now we have a list that contains the letters 'a', 'b', and 'c'. To get information out of a list, you simply use the name of the list and the position in the list that we want. One important thing to understand about Python is that when referencing item's in a list, Python starts counting at zero rather than one. This means, to get the first item in our list, we use the code:
+
+`first_item = test_list[0]`
+
+The number 0 in the square brackets indicate that we want the first item in the list. Some additional examples are shown below.
+
+```
+print(test_list[0]) # This will print 'a', because 'a' is the first item in the list
+print(test_list[1]) # This will print 'b', because 'b' is the second item in the list
+print(test_list[2]) # This will print 'c', because 'c' is the third item in the list
+```
