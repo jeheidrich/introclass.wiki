@@ -305,7 +305,7 @@ for counter in range(1,6):
 
 Running this loop we see that this loop prints the numbers 1 through 5, but why is that? The way the loop functions is it starts at the first value we give, 1 in this case, and assigns that value to the variable we give, 'counter' in this case. Each time the loop happens, 'counter' increases by 1 until it gets to the second value, which is 6 at which point the loop stops. One important thing to note is that in a for loop, it stops 1 number before the second value which is why we the number 5 printed but not the number 6. This isn't very intuitive but it's useful in Python for reasons which we'll talk about later. To recap briefly, 'for' loops are for when you want to repeat a section of code a set number of times.
 
-## 9.1. Exercise
+### 9.1. Exercise
 Earlier in the lesson we added all of the numbers from 1 to 10 and got the number 55. Can you use a for loop to accomplish the same thing? Below is some code to get you started:
 
 ```
@@ -318,7 +318,7 @@ Another snippet of code that should help you is:
 
 `x = x + 1 # This line of code takes whatever the value of x is and increases it by 1`
 
-## 9.2. While loops
+### 9.2. While loops
 Similar to a 'for' loop, a 'while' loop repeats a section of code, only a while loop repeats until as certain condition is met. An example of a while loop is:
 
 ```
@@ -338,5 +338,26 @@ while not user_input == "10":
     user_input = raw_input("Enter the number 10 to stop the loop: ")
 ```
 Run that code and enter a few values that aren't '10' and you'll see that you're prompted over and over to enter the number 10. Now enter the number '10' and you'll see that the loop stops and the program ends. 'While' loops, in contrast to 'for' loops, are for when you want to repeat a section of code an unknown number of times, only stopping when a certain condition is met.
+
+## Modules
+So far everything we've done has been using the basic functionality that the Python language provides, but one powerful thing about modern programming languages and Python in particular is that we can use code developed by other people to make our lives easier.
+
+A common necessity in computer programming is generating random numbers, which are used in games, banking, security, and many other applications. Random number generation is complicated and uses some high level mathematics, but luckily other people have already created ways to do this and we can utilize their work.
+
+To use a module in Python we have to import it:
+
+`import random'
+
+Now that we've imported the module, we can use all of the functionality inside it. The __random__ module has a function in it called randint. It takes two integers as inputs and returns a random integer between the two input integers. It should be noted that it can also return the input integers, so for example:
+
+```
+import random
+
+random_number = random.randint(1, 10) # This will return a random integer from 1 to 10
+```
+
+As you can see above, to call the randint function we have to reference the module that contains it, in this case the __random__ module.
+
+Python has countless modules available online that allow users to do everything from reading files to accessing the web to sending e-mails and more. When approaching a program, make sure to do some Googling to see if anyone has already solved the problem you're working on, it could save you a lot of time.
 
 
