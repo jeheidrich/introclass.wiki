@@ -1,43 +1,30 @@
-Python is a high-level scripting language for general purpose programming.
+Python is a high-level scripting language for general purpose programming. 
 
-Notable organizations that use Python: Google, Wikipedia, Yahoo!, CERN, NASA. The lessons below will start from the very beginning of computer programming and walk step by step through some basic programming concepts while giving students the knowledge needed to create a basic program, in this case a simple Tic Tac Toe game.
+Notable organizations that use Python: Google, Wikipedia, Yahoo!, CERN, NASA. The lessons below will start from the very beginning of computer programming and walk step by step through some basic programming concepts while giving students the knowledge needed to create basic programs.
 
 ## 1. Our first Python script
 
-Navigate to the site below:
+In order to write our script we'll need a code editor to work in. Navigate to the site below:
 
 [Replit Python](https://repl.it/languages/python)
 
 On the left hand side of the page, you'll see your scripting window. This is where we'll be writing and running Python code. On the right side, you'll see the output console. When running your script, any output or messages from the script will be displayed in this output console.
 
-In the scripting window, enter the following text:
+For our first script, enter the following text in the scripting window:
 
 `print("Hello World!")`
 
 Once entered, press the "Run" button at the top of the page. Do you see anything in the output console?
+
+Congratulations, you've just run your first program!
 
 The 'print' function takes whatever text is between the parentheses and prints it out to the console. Displaying information to the console is the most basic way of giving information to a user. It is also very useful when programming to be able to see what your code is doing at different steps in the program.
 
 ### 1.1 Exercise
 Can you change your script to have it print your name? Make sure to note the quotation marks around the text 'Hello World!' in the example above.
 
-### 1.2. Tic-Tac-Toe board
-
-Now that we can print to our console we display a tic tac toe board. For that we'll print 5 lines:
-
-```
-print("1|2|3")
-print("-----")
-print("4|5|6")
-print("-----")
-print("7|8|9")
-```
-
-Try running the lines of code above. What do you see? As we progress through the tic tac toe code we'll be adding to this code, but you can delete it for now in your scripting window.
-
-## 2. Basic operations
-### 2.1. Numerical operations
-Python supports basic and more complex numeric operations, a few of these are listed below as examples.
+## 2. Numeric operations
+Numeric operations are operations that take numbers as inputs and output new numbers. Python supports basic and more complex numeric operations, a few of these are listed below as examples.
 
 ```
 print(1 + 1)  # Addition
@@ -47,15 +34,19 @@ print(10 / 2) # Division
 print(2 ** 2) # Exponentiation (raising to a power)
 print(int(10 / 3)) # Return only integer component
 ```
-Notice here when using the print function that we're not using quotation marks. That's because, rather that Python treating '1 + 1' as text, we want it to treat it as code and evaluate it. 
+Notice here when using the print function that we're not using quotation marks. That's because, rather that Python treating '1 + 1' as text, we want it to treat it as code and evaluate it. Try running the code below and looking at the output:
 
-The '+' can also be used to connect text together, as in the example below:
+`print("1 + 1")`
+
+In this code Python treats '1 + 1' as text so rather than performing the math it simply prints out the text.
+
+Although not a numeric operation, the '+' can also be used to connect text together, as in the example below:
 
 `print("Hello " + "World!")`
 
 The plus sign tells Python to connect the two individual pieces of text into one piece, and then the 'print' function prints that combined text to the console.
 
-### 2.2. Exercise
+### 2.1. Exercise
 Can you print the sum total (addition) of all numbers from 1 to 10?
 
 ## 3. Data types
@@ -66,11 +57,13 @@ What do you see?
 The code above didn't work because the text "Total" is a different data type than the number 55. "Total" is a __string__ (text) and 55 is an __integer__ (number). When Python tries to add these two values together it can't combine these two data types and so it raises an error. While Python is very relaxed about data types, it's still important to know the different data types and what they represent. The list below shows some of the basic data types:
 
 ```
-x = "Hello World!" # x is a string
-x = 'Hello World!' # x is also a string, Python can handle both single and double quotes
-x = 1 # x is an integer
-x = 1.0 # x is a floating point number
-x = True # x is a boolean (True/False)
+"Hello World!" # this is a string
+'Hello World!' # this is also a string, Python can handle both single and double quotes
+1 # this is an integer, which is a whole number
+2018 # this is also an integer
+1.0 # this is a floating point number, which is different from an integer because it can have a decimal portion
+3.14159265 # this is also a floating point number
+True # this is a boolean (True/False)
 ```
 
 We saw above in the numeric operations the int() function, which converts data into the __integer__ type. In programming, this conversion is called 'casting' and it allows us to convert from one data type into another. Similar functions exist for different data types:
@@ -81,6 +74,8 @@ int()   # Cast data to the integer type
 float() # Cast data to the floating point type
 bool()  # Cast data to the boolean type
 ```
+Casting doesn't always work (for instance, casting "Hello World!" to an __int__ doesn't exactly make sense) but in general Python is pretty smart about casting so feel free to try it out if you want to convert between data types.
+
 Knowing this, we can alter our code from above:
 
 `print("Total: " + str(1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10))`
@@ -104,7 +99,7 @@ As expected, we see "Hello World!" print to the console. Variables can store any
 ```
 x = "Test Text"
 x = 1.0
-x = 10 + 5
+x = 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10
 x = False
 ```
 
@@ -116,7 +111,7 @@ print(x + 5)
 ```
 
 ### 4.1. Exercise
-Given the code below and everything we've learned so far, can you have your script output the text "Total : 55"
+Given the code below and everything we've learned so far, can you use the two variables below and have your script output the text "Total : 55"
 
 ```
 x = "Total : "
@@ -126,7 +121,7 @@ Remember that in order to combine two things they have to be of the same data ty
 
 ## 5. User Input
 
-So far we've simply run our scripts as is with no user input, but in reality we're going to want our scripts/programs to be able to take use input from the user. In Python, prompting a user for input looks like the code below:
+So far we've simply run our scripts as is with no user input, but in reality we're going to want our scripts/programs to be able to take use input from the user and respond to what they've input. In Python, the simplest way of prompting a user for input looks like the code below:
 
 ```
 user_input = raw_input("Please enter a number: ")
@@ -138,28 +133,18 @@ Running this code you'll see that the text "Please enter a number: " is displaye
 ### 5.1. Exercise
 Prompt the user to enter a number, double that number (multiply it by two), and then print out the result. One thing to be aware of is that the data from the raw_input() function is a __string__ so in order to use mathematical operations you'll have to cast the input to a number (see Section 3).
 
-### 5.2. Tic-Tac-Toe user entry
-Now that we can take user input, we can re-visit our Tic-Tac-Toe board. Previously we had our board displayed, but now we can add a prompt for the user to enter a move:
-
-```
-print("1|2|3")
-print("-----")
-print("4|5|6")
-print("-----")
-print("7|8|9")
-
-user_input = raw_input("Enter a number to place your move: ")
-```
-
-Currently this input doesn't have any effect on the program, but we're one step closer to a working tic-tac-toe program!
-
 ## 6. Comparator operations
-Comparator operations are used to compare numbers or data, and all of them are evaluated as either True or False. Some of these comparators are listed below:
+Now that we have input from the users, we have to be able to interpret it and have our code act accordingly. For this we have to check the input against what we expect to be input, and for this we'll use comparators. Comparator operations are used to compare numbers or data, and all of them are evaluated as either True or False. Some of these comparators are listed below:
 
 The '==' checks to see if the two values are equal to each other
 ```
 3 == 3 # This evaluates as True because 3 is equal to 3
 3 == 4 # This evaluates as False because 3 is not equal to 4
+```
+This also can be used to compare strings to each other:
+```
+"Hello" == "Hello" # This evaluates as True because "Hello" is equal to "Hello"
+"Hello" == "Hello!" # This evaluates to False because the second "Hello!" has an additional exclamation point
 ```
 The '>' checks to see if the left value is greater than the right value
 ```
