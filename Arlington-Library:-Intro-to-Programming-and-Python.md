@@ -140,9 +140,9 @@ Now that we have input from the users, we have to be able to interpret it and ha
 
 The '==' checks to see if the two values are equal to each other
 ```
-3 == 3 # This evaluates as True because 3 is equal to 3
-3 == 4 # This evaluates as False because 3 is not equal to 4
-x == 2 # This checks to see if the variable x is equal to 3 and evaluates True or False depending on the value of x
+x = 3 # Set the value of the variable x to 3
+x == 3 # This evaluates as True because x is equal to 3
+x == 4 # This evaluates as False because x is not equal to 4
 ```
 This also can be used to compare strings to each other:
 ```
