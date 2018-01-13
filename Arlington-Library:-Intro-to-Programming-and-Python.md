@@ -346,7 +346,7 @@ A common necessity in computer programming is generating random numbers, which a
 
 To use a module in Python we have to import it:
 
-`import random'
+`import random`
 
 Now that we've imported the module, we can use all of the functionality inside it. The __random__ module has a function in it called randint. It takes two integers as inputs and returns a random integer between the two input integers. It should be noted that it can also return the input integers, so for example:
 
