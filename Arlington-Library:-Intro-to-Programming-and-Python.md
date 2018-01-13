@@ -259,21 +259,6 @@ if 1 == 2 or 2 == 3:
 ### 7.3. Exercise
 Prompt the user for two inputs (you'll need two variables for this). For the first input, prompt them to enter '10'. For the second input, prompt them to enter '5'. Add logic to your program to print 'Both inputs correct' if the user enters the correct input for both, and to print 'At least one input correct' if the user enters one correct input.
 
-### 7.4. Tic-Tac-Toe input checks
-Once again we can re-visit our Tic-Tac-Toe game and add to it. Last time we took input from the user, now we can check if it's valid.
-
-```
-print("1|2|3")
-print("-----")
-print("4|5|6")
-print("-----")
-print("7|8|9")
-
-user_input = raw_input("Enter a number to place your move: ")
-
-if user_input == "1" or user_input == "2" or user_input == "3":
-    print("First Row")
-```
 ## 8. Lists 
 A list in Python is like a variable, but instead of storing a single value it stores multiple values. Lists are defined using the square brackets as seen below:
 
@@ -339,7 +324,7 @@ while not user_input == "10":
 ```
 Run that code and enter a few values that aren't '10' and you'll see that you're prompted over and over to enter the number 10. Now enter the number '10' and you'll see that the loop stops and the program ends. 'While' loops, in contrast to 'for' loops, are for when you want to repeat a section of code an unknown number of times, only stopping when a certain condition is met.
 
-## Modules
+## 10. Modules
 So far everything we've done has been using the basic functionality that the Python language provides, but one powerful thing about modern programming languages and Python in particular is that we can use code developed by other people to make our lives easier.
 
 A common necessity in computer programming is generating random numbers, which are used in games, banking, security, and many other applications. Random number generation is complicated and uses some high level mathematics, but luckily other people have already created ways to do this and we can utilize their work.
@@ -359,5 +344,33 @@ random_number = random.randint(1, 10) # This will return a random integer from 1
 As you can see above, to call the randint function we have to reference the module that contains it, in this case the __random__ module.
 
 Python has countless modules available online that allow users to do everything from reading files to accessing the web to sending e-mails and more. When approaching a program, make sure to do some Googling to see if anyone has already solved the problem you're working on, it could save you a lot of time.
+
+## 11. Final Exercise - Rock Paper Scissors
+For the final section of this class, we'll take everything we've learned and put it all together. Rock, Paper, Scissors is a simple game but it's a great example of how to take something simple and think about how to implement it programmatically.
+
+For this exercise, I'll outline the different steps you'll need to take and then it'll be up to you to use what you've learned today to implement those steps.
+
+### 11.1. Simple program
+We'll start simple with a single game of RPS. For this you should:
+
+* Welcome the user/introduce the game
+* Prompt the user for their selection for the game (Rock, Paper, or Scissors)
+* Randomly generate a computer's selection
+* Determine if the user won, lost, or tied
+* Output the results of the match
+
+### 11.2. Adding a little complexity
+To make the game a little easier for the user to play multiple times, for the next exercise we'll have the game repeat until the user wants to quit. To do this you'll use the code you've already created but you'll have to add a couple things:
+
+* Create a 'while' loop that runs until the user enters a quit command
+* Update your user prompt to indicate that the player can now quit with a 'quit' command
+
+### 11.3. Added a scoreboard
+Finally, it would be nice if the user could check their record to see how many games they've won, lost, or tied. To do this, we'll have to add a couple more things:
+
+* Initialize the user's scores to zero
+* Update your user prompt to indicate that the player can now check their score with a 'score' command
+* Update your logic for checking the user input to handle the score command being entered and print the user scores
+* Add logic to update the user scores after a game has been played
 
 
