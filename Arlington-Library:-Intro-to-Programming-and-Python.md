@@ -385,6 +385,25 @@ As you can see above, to call the randint function we have to reference the modu
 
 Python has countless modules available online that allow users to do everything from reading files to accessing the web to sending e-mails and more. When approaching a program, make sure to do some Googling to see if anyone has already solved the problem you're working on, it could save you a lot of time.
 
+### 10.1 Example
+We'll be using the rantint function in our Rock Paper Scissors game in order to generate a random play from the computer. The code below shows how we can do this:
+
+```
+import random
+random_number = random.randint(1,3) # Because we have 3 choices (rock, paper, or scissors), we want to generate a random number from 1 to 3
+
+# Based on the random number we generated, define a variable called 'computer_choice' that has either rock, paper, or scissors based on the random number we generated
+if random_number == 1:
+    computer_choice = "Rock"
+if random_number == 2:
+    computer_choice = "Paper"
+if random_number == 3:
+    computer_choice = "Scissors"
+
+print("The computer choice is " + computer_choice)
+
+Try running the code above a few times. You'll see that when you run it multiple times you get different answers. This is due to the random module generating a different number each time the script is run.
+
 ## 11. Final Exercise - Rock Paper Scissors
 For the final section of this class, we'll take everything we've learned and put it all together. Rock, Paper, Scissors is a simple game but it's a great example of how to take something simple and think about how to implement it programmatically.
 
@@ -395,7 +414,7 @@ We'll start simple with a single game of RPS. For this you should:
 
 * Welcome the user/introduce the game
 * Prompt the user for their selection for the game (Rock, Paper, or Scissors)
-* Randomly generate a computer's selection
+* Randomly generate a computer's selection (this code can be taken directly from the 'Modules' section
 * Determine if the user won, lost, or tied
 * Output the results of the match
 
