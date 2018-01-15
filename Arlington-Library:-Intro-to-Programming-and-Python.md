@@ -240,7 +240,7 @@ Now that we have user input and comparators we can use these to check the user i
 
 ```
 user_input = raw_input("Please enter the number 10: ")
-if user_input == "10":
+if user_input == str(10):
     print("Correct Input")
 ```
 
@@ -250,7 +250,7 @@ Note the colons at the end of the 'if' line. This is to tell Python that the nex
 
 ```
 user_input = raw_input("Please enter the number 10: ")
-if user_input == "10":
+if user_input == str(10):
 print("Correct Input")
 ```
 
@@ -260,7 +260,7 @@ The 'if' statement also has a counterpart called the 'else' statement, an exampl
 
 ```
 user_input = raw_input("Please enter the number 10: ")
-if user_input == "10":
+if user_input == str(10):
     print("Correct Input")
 else:
     print("Incorrect Input")
@@ -320,13 +320,27 @@ Loops are an important part of programming. A loop is a way to run the same sect
 
 ```
 user_input = ""
-while not int(user_input) == 10:
+while not user_input == str(10):
     user_input = raw_input("Enter the number 10 to stop the loop: ")
 ```
 
 Try running the above code and try entering values other than 10. What do you see? Now try entering 10 and see what happens. The code within the loop, in this case the prompt for user to input the number 10, runs until the user inputs the number 10, at which point the loop stops. 'While' loops are for when you want to repeat a section of code an unknown number of times, only stopping when a certain condition is met.
 
+### 8.1. Exercise
+Create a while loop that runs until a user enters the text 'Quit'. Inside the loop prompt the user with text similar to "Type 'Quit' to exit: ".
+
+### 8.2. For Loops
+
 The loop that runs a set number of times is called a 'for' loop, and it looks like this:
+
+```
+counter = 1
+while counter < 6:
+    print(counter)
+    counter = counter + 1
+```
+
+If you run this code, what do you see? 
 
 ```
 for counter in range(1,6):
@@ -347,22 +361,6 @@ for counter in range(1,11):
 Another snippet of code that should help you is:
 
 `x = x + 1 # This line of code takes whatever the value of x is and increases it by 1`
-
-### 9.2. While loops
-Similar to a 'for' loop, a 'while' loop repeats a section of code, only a while loop repeats until as certain condition is met. An example of a while loop is:
-
-```
-counter = 1
-while counter < 6:
-    print(counter)
-    counter = counter + 1
-```
-
-If you run this code, what do you see? 
-
-As you can see, this loop does exactly the same thing as our 'for' loop from above. This is a simple version of a 'while' loop, but while loops are versatile because they can loop indefinitely if needed. Let's take a look at the code below:
-
-Run that code and enter a few values that aren't '10' and you'll see that you're prompted over and over to enter the number 10. Now enter the number '10' and you'll see that the loop stops and the program ends. 'While' loops, in contrast to 'for' loops, are for when you want to repeat a section of code an unknown number of times, only stopping when a certain condition is met.
 
 ## 10. Modules
 So far everything we've done has been using the basic functionality that the Python language provides, but one powerful thing about modern programming languages and Python in particular is that we can use code developed by other people to make our lives easier.
