@@ -390,7 +390,7 @@ We'll be using the rantint function in our Rock Paper Scissors game in order to 
 import random
 random_number = random.randint(1,3) # Because we have 3 choices (rock, paper, or scissors), we want to generate a random number from 1 to 3
 
-# Based on the random number we generated, define a variable called 'computer_choice' that has either rock, paper, or scissors based on the random number we generated
+# Based on the random number we generated, define a variable called 'computer_choice' that has either rock, paper, or scissors
 if random_number == 1:
     computer_choice = "Rock"
 if random_number == 2:
