@@ -1,6 +1,15 @@
 Python is a high-level scripting language for general purpose programming. 
 
-Notable organizations that use Python: Google, Wikipedia, Yahoo!, CERN, NASA. The lessons below will start from the very beginning of computer programming and walk step by step through some basic programming concepts while giving students the knowledge needed to create basic programs.
+Notable organizations that use Python: Google, Wikipedia, Yahoo!, CERN, NASA. The lessons below will start from the very beginning of computer programming and walk step by step through some basic programming concepts while giving students the knowledge needed to create basic programs. We'll be covering the following topics (or as many as we can get through in the time we have):
+* Numerical Operators
+* Data Types
+* Variables
+* User Input
+* Comparator Operations
+* Logical Operators
+* While Loops
+* Modules
+These will all be building to our final exercise where we'll create a basic Rock-Paper-Scissors game using the skills we've learned in class.
 
 ## 1. Our first Python script
 
@@ -18,7 +27,7 @@ Once entered, press the "Run" button at the top of the page. Do you see anything
 
 Congratulations, you've just run your first program!
 
-The 'print' function takes whatever text is between the parentheses and prints it out to the console. Displaying information to the console is the most basic way of giving information to a user. It is also very useful when programming to be able to see what your code is doing at different steps in the program.
+Here we see our first example of a __function__, which in Python can be recognized by the (). In programming, a function is a piece of code that the programmer gives information to, the function the does something specific with that information. In this case, the information that the 'print' function takes is the text between the parentheses and the function prints that text out to the console. Displaying information to the console is the most basic way of giving information to a user. It is also very useful when programming to be able to see what your code is doing at different steps in the program. 
 
 ### 1.1 Exercise
 Can you change your script to have it print your name? Make sure to note the quotation marks around the text 'Hello World!' in the example above.
@@ -46,7 +55,12 @@ Although not a numeric operation, the '+' can also be used to connect text toget
 
 The plus sign tells Python to connect the two individual pieces of text into one piece, and then the 'print' function prints that combined text to the console.
 
-### 2.1. Exercise
+### 2.1. Comments
+Another thing that's shown in the sample code above is something called a __comment__. Comments are text inside  your script that are ignored by Python when running the script. These are useful because they can be used to add notes or explanations to your script without having to change the way the script runs. In Python, the __#__ indicates a comment, and everything following a __#__ on a line of code will be ignored when you run your script. 
+
+The __#__ can also be used to remove code from your script without deleting it forever. By putting a __#__ at the beginning of a line of code, it will be ignored when you run your program. For this course, I would recommend rather than deleting code after an exercise, you simply comment the code out using the __#__ at the start of the line. That way, if you want to look back at earlier exercises all of your code will still be there.
+
+### 2.2. Exercise
 Can you print the sum total (addition) of all numbers from 1 to 10?
 
 ## 3. Data types
@@ -96,13 +110,21 @@ Now the text "Hello World!" is stored in the variable x. Because of that, whenev
 
 `print(x)`
 
-As expected, we see "Hello World!" print to the console. Variables can store any data types, for example:
+As expected, we see "Hello World!" print to the console. A problem with the code above is, the variable name 'x' isn't very descriptive. When naming variables, using a descriptive name is important. That will allow you to keep track of your variables easier when coding. With this in mind we can re-write the code above:
+
+`hello_world = "Hello World!"`
+
+`print(hello_world)`
+
+### 4.1. Data Types
+
+Variables can store any data types, for example:
 
 ```
-x = "Test Text"
-x = 1.0
-x = 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10
-x = False
+str_var = "Test Text"
+float_var = 1.0
+int_var = 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10
+bool_var = False
 ```
 
 Variables can be used exactly the same as the value they store. In the following code, what do we expect to see printed out?
@@ -116,8 +138,8 @@ print(x + 5)
 Given the code below and everything we've learned so far, can you use the two variables below and have your script output the text "Total : 55"
 
 ```
-x = "Total : "
-y = (1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10)
+str_var = "Total : "
+int_var = (1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10)
 ```
 Remember that in order to combine two things they have to be of the same data type, so it may be necessary to convert, or cast your data to a different type.
 
@@ -133,7 +155,7 @@ print("The user entered: " + user_input)
 Running this code you'll see that the text "Please enter a number: " is displayed and the console is waiting for user input. After typing your input and pressing enter, the second line of the script is executed and the input is printed out. The variable 'user_input' now contains the text that the user entered.
 
 ### 5.1. Exercise
-Prompt the user to enter a number, double that number (multiply it by two), and then print out the result. One thing to be aware of is that the data from the raw_input() function is a __string__ so in order to use mathematical operations you'll have to cast the input to a number (see Section 3).
+Prompt the user to enter a number, add 10 to it, and then print out the result. One thing to be aware of is that the data from the raw_input() function is a __string__ so in order to use mathematical operations you'll have to cast the input to a number (see Section 3).
 
 ## 6. Comparator operations
 Now that we have input from the users, we have to be able to interpret it and have our code act accordingly. For this we have to check the input against what we expect to be input, and for this we'll use comparators. Comparator operations are used to compare numbers or data, and all of them are evaluated as either True or False. Some of these comparators are listed below:
