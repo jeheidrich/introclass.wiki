@@ -401,6 +401,7 @@ if random_number == 3:
     computer_choice = "Scissors"
 
 print("The computer choice is " + computer_choice)
+```
 
 Try running the code above a few times. You'll see that when you run it multiple times you get different answers. This is due to the random module generating a different number each time the script is run.
 
