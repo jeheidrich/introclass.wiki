@@ -167,9 +167,13 @@ This code does exactly what we expect it to do, but it's kind of hard to read, s
 
 ```
 user_input = raw_input("Please enter a number: ") # Prompt the user for a number
+
 user_input_int = int(user_input) # Convert the input string into an integer
+
 user_input_plus_ten = user_input_int + 10 # Add 10 to the input
+
 user_input_plus_ten_string = str(user_input_plus_ten) # Convert the final value to a string for printing
+
 print("The user entered: " + user_input_plus_ten_string) # Print the output
 ```
 
@@ -309,10 +313,20 @@ if 1 == 2 or 2 == 3:
 ```
 
 ### 7.3. Exercise
-Prompt the user for two inputs (you'll need two variables for this). For the first input, prompt them to enter '10'. For the second input, prompt them to enter '5'. Add logic to your program to print 'Both inputs correct' if the user enters the correct input for both, and to print 'At least one input correct' if the user enters one correct input.
+Prompt the user to enter either 'Rock', 'Paper', or 'Scissors'. Add a statement that checks to see if the user has entered one of those three values. If the user entered one of the three values print 'Correct Input', otherwise print 'Incorrect Input'.
 
-## 9. Loops
-Loops are an important part of programming. A loop is a way to run the same section of code multiple times, either a set number of times or until a certain condition is met. The loop that runs a set number of times is called a 'for' loop, and it looks like this:
+## 8. Loops
+Loops are an important part of programming. A loop is a way to run the same section of code multiple times, either a set number of times or until a certain condition is met. The loop that runs until a condition is met is called a 'while' loop, and it looks like this:
+
+```
+user_input = ""
+while not int(user_input) == 10:
+    user_input = raw_input("Enter the number 10 to stop the loop: ")
+```
+
+Try running the above code and try entering values other than 10. What do you see? Now try entering 10 and see what happens. The code within the loop, in this case the prompt for user to input the number 10, runs until the user inputs the number 10, at which point the loop stops. 'While' loops are for when you want to repeat a section of code an unknown number of times, only stopping when a certain condition is met.
+
+The loop that runs a set number of times is called a 'for' loop, and it looks like this:
 
 ```
 for counter in range(1,6):
@@ -348,11 +362,6 @@ If you run this code, what do you see?
 
 As you can see, this loop does exactly the same thing as our 'for' loop from above. This is a simple version of a 'while' loop, but while loops are versatile because they can loop indefinitely if needed. Let's take a look at the code below:
 
-```
-user_input = ""
-while not user_input == "10":
-    user_input = raw_input("Enter the number 10 to stop the loop: ")
-```
 Run that code and enter a few values that aren't '10' and you'll see that you're prompted over and over to enter the number 10. Now enter the number '10' and you'll see that the loop stops and the program ends. 'While' loops, in contrast to 'for' loops, are for when you want to repeat a section of code an unknown number of times, only stopping when a certain condition is met.
 
 ## 10. Modules
