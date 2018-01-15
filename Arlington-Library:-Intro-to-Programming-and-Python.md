@@ -153,10 +153,10 @@ user_input = raw_input("Please enter a number: ")
 print("The user entered: " + user_input)
 ```
 
-Running this code you'll see that the text "Please enter a number: " is displayed and the console is waiting for user input. After typing your input and pressing enter, the second line of the script is executed and the input is printed out. The variable 'user_input' now contains the text that the user entered.
+Running this code you'll see that the text "Please enter a number: " is displayed and the console is waiting for user input. After typing your input and pressing enter, the second line of the script is executed and the input is printed out. The 'raw_input' function displays the input text to the user, and it stores the value in the 'user_input' variable as a string. 
 
 ### 5.1. Exercise
-Prompt the user to enter a number, add 10 to it, and then print out the result. One thing to be aware of is that the data from the raw_input() function is a __string__ so in order to use mathematical operations you'll have to cast the input to a number (see Section 3).
+Prompt the user to enter a number, add 10 to it, and then print out the result. Remember, the data from the raw_input() function is a string so in order to use mathematical operations you'll have to cast the input to a number (see Section 3).
 
 ## 6. Comparator operations
 Now that we have input from the users, we have to be able to interpret it and have our code act accordingly. For this we have to check the input against what we expect to be input, and for this we'll use comparators. Comparator operations are used to compare numbers or data, and all of them are evaluated as either True or False. Some of these comparators are listed below:
@@ -169,35 +169,41 @@ x == 4 # This evaluates as False because x is not equal to 4
 ```
 This also can be used to compare strings to each other:
 ```
-"Hello" == "Hello" # This evaluates as True because "Hello" is equal to "Hello"
-"Hello" == "Hello!" # This evaluates to False because the second "Hello!" has an additional exclamation point
+x = "Hello" # Set the value of the variable x to "Hello"
+x == "Hello" # This evaluates as True because "Hello" is equal to "Hello"
+x == "Hello!" # This evaluates to False because the second "Hello!" has an additional exclamation point
 ```
 The '>' checks to see if the left value is greater than the right value
 ```
-4 > 3 # This evaluates as True because 4 is greater than 3
-4 > 5 # This evaluates as False because 4 is not greater than 5
+x = 4 # Set the value of the variable x to 4
+x > 3 # This evaluates as True because x is greater than 3
+x > 5 # This evaluates as False because x is not greater than 5
 ```
 The '<' checks to see if the left value is less than the right value
 ```
-4 < 5 # This evaluates as True because 4 is less than 5
-4 < 3 # This evaluates as False because 4 is not less than 3
+x = 4 # Set the value of the variable x to 4
+x < 5 # This evaluates as True because x is less than 5
+x < 3 # This evaluates as False because x is not less than 3
 ```
 The '>=' checks to see if the left value is greater than or equal to the right value
 ```
-4 > 4 # This evaluates as False because 4 is not greater than 4
-4 >= 4 # This evaluates as True because 4 is greater than or equal to 4
+x = 4 # Set the value of the variable x to 4
+x > 4 # This evaluates as False because x is not greater than 4
+x >= 4 # This evaluates as True because x is greater than or equal to 4
 ```
 
 The '>=' checks to see if the left value is less than or equal to the right value
 ```
-4 < 4 # This evaluates as False because 4 is not less than 4
-4 <= 4 # This evaluates as True because 4 is less than or equal to 4
+x = 4 # Set the value of the variable x to 4
+x < 4 # This evaluates as False because x is not less than 4
+x <= 4 # This evaluates as True because x is less than or equal to 4
 ```
 
 Finally, the 'not' operator reverses a comparator, for instance:
 ```
-2 == 2 # This evaluates to True because 2 is equal to 2
-not 2 == 2 # This evaluates as False because the 'not' operator switches the True to False
+x = 2 # Set the value of the variable x to 2
+x == 2 # This evaluates to True because x is equal to 2
+not x == 2 # This evaluates as False because the 'not' operator switches the True to False
 ```
 
 Try printing a few of the above statements to get a feel for how these operators work.
