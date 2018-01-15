@@ -155,8 +155,28 @@ print("The user entered: " + user_input)
 
 Running this code you'll see that the text "Please enter a number: " is displayed and the console is waiting for user input. After typing your input and pressing enter, the second line of the script is executed and the input is printed out. The 'raw_input' function displays the input text to the user, and it stores the value in the 'user_input' variable as a string. 
 
-### 5.1. Exercise
-Prompt the user to enter a number, add 10 to it, and then print out the result. Remember, the data from the raw_input() function is a string so in order to use mathematical operations you'll have to cast the input to a number (see Section 3).
+### 5.1. Example
+For this example, we'll prompt the user to enter a number, add 10 to it, and then output the results. Based on how we've done things :
+
+```
+user_input = raw_input("Please enter a number: ")
+print("The user entered: " + str(int(user_input) + 10))
+```
+
+This code does exactly what we expect it to do, but it's kind of hard to read, so now, for an exercise, we'll re-write this code using variables.
+
+```
+user_input = raw_input("Please enter a number: ") # Prompt the user for a number
+user_input_int = int(user_input) # Convert the input string into an integer
+user_input_plus_ten = user_input_int + 10 # Add 10 to the input
+user_input_plus_ten_string = str(user_input_plus_ten) # Convert the final value to a string for printing
+print("The user entered: " + user_input_plus_ten_string) # Print the output
+```
+
+This code does the same thing as our code above but it much more readable and much easier to edit. Writing your code in a way that's readable is very important, as it makes it easier to debug and easier for others to understand.
+
+## 5.2. Exercise
+Prompt the user to enter the year they were born and print out the age they were at the end of 2017. Remember, the data from the raw_input() function is a string so in order to use mathematical operations you'll have to cast the input to a number (see Section 3).
 
 ## 6. Comparator operations
 Now that we have input from the users, we have to be able to interpret it and have our code act accordingly. For this we have to check the input against what we expect to be input, and for this we'll use comparators. Comparator operations are used to compare numbers or data, and all of them are evaluated as either True or False. Some of these comparators are listed below:
