@@ -7,7 +7,7 @@ Notable organizations that use Python: Google, Wikipedia, Yahoo!, CERN, NASA. Th
 * User Input
 * Comparator Operations
 * Logical Operators
-* While Loops
+* Loops
 * Modules
 
 These will all be building to our final exercise where we'll create a basic Rock-Paper-Scissors game using the concepts we've learned in class.
