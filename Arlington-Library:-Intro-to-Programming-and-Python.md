@@ -410,7 +410,7 @@ We'll start simple with a single game of RPS. For this you should:
 
 * Welcome the user/introduce the game
 * Prompt the user for their selection for the game (Rock, Paper, or Scissors)
-* Randomly generate a computer's selection (this code can be taken directly from the 'Modules' section
+* Randomly generate a computer's selection (this code can be taken directly from the 'Modules' section)
 * Determine if the user won, lost, or tied
 * Output the results of the match
 
