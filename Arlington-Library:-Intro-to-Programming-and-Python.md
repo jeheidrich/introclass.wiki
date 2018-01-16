@@ -450,3 +450,9 @@ print(test_list[0]) # This will print 'a', because 'a' is the first item in the 
 print(test_list[1]) # This will print 'b', because 'b' is the second item in the list
 print(test_list[2]) # This will print 'c', because 'c' is the third item in the list
 ```
+
+In order to determine the number of items in a list, we can use the 'len' function:
+
+`print(len(test_list))`
+
+We see that the length of 3 is printed. 
