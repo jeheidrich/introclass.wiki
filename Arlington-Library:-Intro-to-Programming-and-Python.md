@@ -330,24 +330,23 @@ Try running the above code and try entering values other than 10. What do you se
 Create a while loop that runs until a user enters the text 'Quit'. Inside the loop prompt the user with text similar to "Type 'Quit' to exit: ".
 
 ### 8.2. For Loops
-
-The loop that runs a set number of times is called a 'for' loop, and it looks like this:
+Let's say that rather than looping until a condition happens, we know that we actually just want to run the code a set number of times. Technically, we can do that with a 'while' loop, and it would look something like this:
 
 ```
-counter = 1
-while counter < 6:
+counter = 1 # Set a variable to an initial value to start counting from
+while counter < 6: # Loop while our counter is less than our end value
     print(counter)
-    counter = counter + 1
+    counter = counter + 1 # Each loop, add one to our counter
 ```
 
-If you run this code, what do you see? 
+Running this code, we see the counter print from 1 to 5. At the end of the last loop, counter gets incremented to 6, so when it checks the condition for the loop it's no longer true so the loop exits. While this is obviously possible to do with 'while' loops, there is a specific loop for this called a 'for' loop, which looks like this:
 
 ```
 for counter in range(1,6):
     print(counter)
 ```
 
-Running this loop we see that this loop prints the numbers 1 through 5, but why is that? The way the loop functions is it starts at the first value we give, 1 in this case, and assigns that value to the variable we give, 'counter' in this case. Each time the loop happens, 'counter' increases by 1 until it gets to the second value, which is 6 at which point the loop stops. One important thing to note is that in a for loop, it stops 1 number before the second value which is why we the number 5 printed but not the number 6. This isn't very intuitive but it's useful in Python for reasons which we'll talk about later. To recap briefly, 'for' loops are for when you want to repeat a section of code a set number of times.
+Running this loop we see that this loop prints the numbers 1 through 5 just like the while loop, but this time instead of us having to define counter and then add one to it each time, the for loop takes care of that for us. The 'range' function defines the start and end values of the counter, and one thing to be aware of is that just like we saw in our 'while' loop example, the loop stops when the counter gets to 6 meaning the loop only occurs 5 times. This is kind of counter-intuitive but we'll learn later that there's a good reason for it to function this way.
 
 ### 9.1. Exercise
 Earlier in the lesson we added all of the numbers from 1 to 10 and got the number 55. Can you use a for loop to accomplish the same thing? Below is some code to get you started:
@@ -362,7 +361,7 @@ Another snippet of code that should help you is:
 
 `x = x + 1 # This line of code takes whatever the value of x is and increases it by 1`
 
-## 10. Modules
+## 9. Modules
 So far everything we've done has been using the basic functionality that the Python language provides, but one powerful thing about modern programming languages and Python in particular is that we can use code developed by other people to make our lives easier.
 
 A common necessity in computer programming is generating random numbers, which are used in games, banking, security, and many other applications. Random number generation is complicated and uses some high level mathematics, but luckily other people have already created ways to do this and we can utilize their work.
@@ -383,7 +382,7 @@ As you can see above, to call the randint function we have to reference the modu
 
 Python has countless modules available online that allow users to do everything from reading files to accessing the web to sending e-mails and more. When approaching a program, make sure to do some Googling to see if anyone has already solved the problem you're working on, it could save you a lot of time.
 
-### 10.1 Example
+### 9.1 Example
 We'll be using the rantint function in our Rock Paper Scissors game in order to generate a random play from the computer. The code below shows how we can do this:
 
 ```
@@ -403,12 +402,12 @@ print("The computer choice is " + computer_choice)
 
 Try running the code above a few times. You'll see that when you run it multiple times you get different answers. This is due to the random module generating a different number each time the script is run.
 
-## 11. Final Exercise - Rock Paper Scissors
+## 10. Final Exercise - Rock Paper Scissors
 For the final section of this class, we'll take everything we've learned and put it all together. Rock, Paper, Scissors is a simple game but it's a great example of how to take something simple and think about how to implement it programmatically.
 
 For this exercise, I'll outline the different steps you'll need to take and then it'll be up to you to use what you've learned today to implement those steps.
 
-### 11.1. Simple program
+### 10.1. Simple program
 We'll start simple with a single game of RPS. For this you should:
 
 * Welcome the user/introduce the game
@@ -417,13 +416,13 @@ We'll start simple with a single game of RPS. For this you should:
 * Determine if the user won, lost, or tied
 * Output the results of the match
 
-### 11.2. Adding a little complexity
+### 10.2. Adding a little complexity
 To make the game a little easier for the user to play multiple times, for the next exercise we'll have the game repeat until the user wants to quit. To do this you'll use the code you've already created but you'll have to add a couple things:
 
 * Create a 'while' loop that runs until the user enters a quit command
 * Update your user prompt to indicate that the player can now quit with a 'quit' command
 
-### 11.3. Adding a scoreboard
+### 10.3. Adding a scoreboard
 Finally, it would be nice if the user could check their record to see how many games they've won, lost, or tied. To do this, we'll have to add a couple more things:
 
 * Initialize the user's scores to zero
@@ -431,7 +430,7 @@ Finally, it would be nice if the user could check their record to see how many g
 * Update your logic for checking the user input to handle the score command being entered and print the user scores
 * Add logic to update the user scores after a game has been played
 
-## 8. Lists 
+## 11. Lists 
 A list in Python is like a variable, but instead of storing a single value it stores multiple values. Lists are defined using the square brackets as seen below:
 
 `test_list = []`
