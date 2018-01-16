@@ -357,9 +357,7 @@ for counter in range(1,11):
     # Add your code here
 ```
 
-Another snippet of code that should help you is:
-
-`x = x + 1 # This line of code takes whatever the value of x is and increases it by 1`
+Remember that similar to our sample 'while' loop, the value in counter starts at 1 and increments by one each loop.
 
 ## 9. Modules
 So far everything we've done has been using the basic functionality that the Python language provides, but one powerful thing about modern programming languages and Python in particular is that we can use code developed by other people to make our lives easier.
