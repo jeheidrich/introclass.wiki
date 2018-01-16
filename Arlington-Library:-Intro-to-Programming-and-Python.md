@@ -179,7 +179,7 @@ print("The user entered: " + user_input_plus_ten_string) # Print the output
 
 This code does the same thing as our code above but it much more readable and much easier to edit. Writing your code in a way that's readable is very important, as it makes it easier to debug and easier for others to understand.
 
-## 5.2. Exercise
+### 5.2. Exercise
 Prompt the user to enter the year they were born and print out the age they were at the end of 2017. Remember, the data from the raw_input() function is a string so in order to use mathematical operations you'll have to cast the input to a number (see Section 3).
 
 ## 6. Comparator operations
@@ -232,10 +232,10 @@ not x == 2 # This evaluates as False because the 'not' operator switches the Tru
 
 Try printing a few of the above statements to get a feel for how these operators work.
 
-## 6.1. Exercise
+### 6.1. Exercise
 Prompt the user to enter the number 10. Print out whether or not the user input is equal to 10. Test your script by entering '10' and also entering '5'. Does the script show the correct output?
 
-### 7. Logical Operators
+## 7. Logical Operators
 Now that we have user input and comparators we can use these to check the user input and change the behavior of our script. In order to do that we'll use what's called an __if statement__:
 
 ```
@@ -348,7 +348,7 @@ for counter in range(1,6):
 
 Running this loop we see that this loop prints the numbers 1 through 5 just like the while loop, but this time instead of us having to define counter and then add one to it each time, the for loop takes care of that for us. The 'range' function defines the start and end values of the counter, and one thing to be aware of is that just like we saw in our 'while' loop example, the loop stops when the counter gets to 6 meaning the loop only occurs 5 times. This is kind of counter-intuitive but we'll learn later that there's a good reason for it to function this way.
 
-### 9.1. Exercise
+### 8.3. Exercise
 Earlier in the lesson we added all of the numbers from 1 to 10 and got the number 55. Can you use a for loop to accomplish the same thing? Below is some code to get you started:
 
 ```
