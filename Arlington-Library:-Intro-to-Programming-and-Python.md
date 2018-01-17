@@ -153,7 +153,7 @@ user_input = raw_input("Please enter a number: ")
 print("The user entered: " + user_input)
 ```
 
-Running this code you'll see that the text "Please enter a number: " is displayed and the console is waiting for user input. After typing your input and pressing enter, the second line of the script is executed and the input is printed out. The 'raw_input' function is a new type of function in that not only does it take input from the user, after it runs it returns information to the user as well. In this case, 'raw_input' displays the input text to the user, and it stores the information returned, in this case the user input, in the 'user_input' variable as a string. 
+Running this code you'll see that the text "Please enter a number: " is displayed and the console is waiting for user input. After typing your input and pressing enter, the second line of the script is executed and the input is printed out. The 'raw_input' function is a new type of function in that not only does it take input from the user, after it runs it returns information to the user. In this case, 'raw_input' displays the input text to the user, and it stores the information returned, in this case the user input, in the 'user_input' variable as a string. 
 
 ### 5.1. Example
 For this example, we'll prompt the user to enter a number, add 10 to it, and then output the results. Based on how we've done things :
