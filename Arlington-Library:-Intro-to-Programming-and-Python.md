@@ -28,7 +28,7 @@ Once entered, press the "Run" button at the top of the page. Do you see anything
 
 Congratulations, you've just run your first program!
 
-Here we see our first example of a __function__, which in Python can be recognized by the (). In programming, a function is a piece of code that the programmer gives information to, the function the does something specific with that information. In this case, the information that the 'print' function takes is the text between the parentheses and the function prints that text out to the console. Displaying information to the console is the most basic way of giving information to a user. It is also very useful when programming to be able to see what your code is doing at different steps in the program. 
+Here we see our first example of a __function__, which in Python can be recognized by the (). In programming a function is a piece of code that the programmer gives information to and the function then does something specific with that information. In this case, the information that the 'print' function takes is the text between the parentheses and the function prints that text out to the console. Displaying information to the console is the most basic way of giving information to a user. It is also very useful when programming to be able to see what your code is doing at different steps in the program. 
 
 ### 1.1 Exercise
 Can you change your script to have it print your name? Make sure to note the quotation marks around the text 'Hello World!' in the example above.
@@ -153,7 +153,7 @@ user_input = raw_input("Please enter a number: ")
 print("The user entered: " + user_input)
 ```
 
-Running this code you'll see that the text "Please enter a number: " is displayed and the console is waiting for user input. After typing your input and pressing enter, the second line of the script is executed and the input is printed out. The 'raw_input' function displays the input text to the user, and it stores the value in the 'user_input' variable as a string. 
+Running this code you'll see that the text "Please enter a number: " is displayed and the console is waiting for user input. After typing your input and pressing enter, the second line of the script is executed and the input is printed out. The 'raw_input' function is a new type of function in that not only does it take input from the user, after it runs it returns information to the user as well. In this case, 'raw_input' displays the input text to the user, and it stores the information returned, in this case the user input, in the 'user_input' variable as a string. 
 
 ### 5.1. Example
 For this example, we'll prompt the user to enter a number, add 10 to it, and then output the results. Based on how we've done things :
