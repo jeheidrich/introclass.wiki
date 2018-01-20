@@ -432,6 +432,7 @@ if random_number == 2:
     computer_choice = "Paper"
 if random_number == 3:
     computer_choice = "Scissors"
+print("The computer choice is " + computer_choice)
 
 # No matter what, if the two choices are the same the game is tied
 if user_choice == computer_choice:
