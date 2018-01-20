@@ -462,6 +462,52 @@ To make the game a little easier for the user to play multiple times, for the ne
 * Create a 'while' loop that runs until the user enters a quit command
 * Update your user prompt to indicate that the player can now quit with a 'quit' command
 
+```
+# Welcome the user
+print("Welcome to Rock, Paper Scissors!")
+
+user_choice = ""
+
+# Loop until the user enters quit
+while not user_choice == "Quit":
+    # Prompt the user for their choice
+    user_choice = raw_input("Enter Rock, Paper, or Scissors, or enter Quit to quit the game: ")
+
+    # Generate the computer's selection
+    import random
+    random_number = random.randint(1,3) # Because we have 3 choices (rock, paper, or scissors), we want to generate a random number from 1 to 3
+
+    # Based on the random number we generated, define a variable called 'computer_choice' that has either rock, paper, or scissors
+    if random_number == 1:
+        computer_choice = "Rock"
+    if random_number == 2:
+        computer_choice = "Paper"
+    if random_number == 3:
+        computer_choice = "Scissors"
+    print("The computer choice is " + computer_choice)
+    
+    # No matter what, if the two choices are the same the game is tied
+    if user_choice == computer_choice:
+        print("Tie Game!")
+
+    # Check all scenarios and output the results
+    if user_choice == "Rock":
+        if computer_choice == "Scissors":
+            print("You won!")
+        if computer_choice == "Paper":
+            print("You lost!")
+    if user_choice == "Scissors":
+        if computer_choice == "Paper":
+            print("You won!")
+        if computer_choice == "Rock":
+            print("You lost!")
+    if user_choice == "Paper":
+        if computer_choice == "Rock":
+            print("You won!")
+        if computer_choice == "Scissors":
+            print("You lost!")
+```
+
 ### 10.3. Adding a scoreboard
 Finally, it would be nice if the user could check their record to see how many games they've won, lost, or tied. To do this, we'll have to add a couple more things:
 
