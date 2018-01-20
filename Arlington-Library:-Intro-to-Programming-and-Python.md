@@ -571,6 +571,8 @@ while not user_choice == "Quit":
         if computer_choice == "Scissors":
             print("You lost!")
             losses = losses + 1
+
+    # Display scores
     print("You've tied " + str(ties) + " games")
     print("You've won " + str(wins) + " games")
     print("You've lost " + str(losses) + " games")
