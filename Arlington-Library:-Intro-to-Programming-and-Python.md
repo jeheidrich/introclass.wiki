@@ -512,9 +512,69 @@ while not user_choice == "Quit":
 Finally, it would be nice if the user could check their record to see how many games they've won, lost, or tied. To do this, we'll have to add a couple more things:
 
 * Initialize the user's scores to zero
-* Update your user prompt to indicate that the player can now check their score with a 'score' command
-* Update your logic for checking the user input to handle the score command being entered and print the user scores
 * Add logic to update the user scores after a game has been played
+* Update your code to print the user scores after each game
+
+```
+# Initialize user's scores to zero
+ties = 0
+wins = 0
+losses = 0
+
+# Welcome the user
+print("Welcome to Rock, Paper Scissors!")
+
+user_choice = ""
+
+# Loop until the user enters quit
+while not user_choice == "Quit":
+    # Prompt the user for their choice
+    user_choice = raw_input("Enter Rock, Paper, or Scissors, or enter Quit to quit the game: ")
+
+    # Generate the computer's selection
+    import random
+    random_number = random.randint(1,3) # Because we have 3 choices (rock, paper, or scissors), we want to generate a random number from 1 to 3
+
+    # Based on the random number we generated, define a variable called 'computer_choice' that has either rock, paper, or scissors
+    if random_number == 1:
+        computer_choice = "Rock"
+    if random_number == 2:
+        computer_choice = "Paper"
+    if random_number == 3:
+        computer_choice = "Scissors"
+    print("The computer choice is " + computer_choice)
+    
+    # No matter what, if the two choices are the same the game is tied
+    if user_choice == computer_choice:
+        print("Tie Game!")
+        ties = ties + 1
+
+    # Check all scenarios and output the results
+    if user_choice == "Rock":
+        if computer_choice == "Scissors":
+            print("You won!")
+            wins = wins + 1
+        if computer_choice == "Paper":
+            print("You lost!")
+            losses = losses + 1
+    if user_choice == "Scissors":
+        if computer_choice == "Paper":
+            print("You won!")
+            wins = wins + 1
+        if computer_choice == "Rock":
+            print("You lost!")
+            losses = losses + 1
+    if user_choice == "Paper":
+        if computer_choice == "Rock":
+            print("You won!")
+            wins = wins + 1
+        if computer_choice == "Scissors":
+            print("You lost!")
+            losses = losses + 1
+    print("You've tied " + str(ties) + " games")
+    print("You've won " + str(wins) + " games")
+    print("You've lost " + str(losses) + " games")
+```
 
 ## 11. Lists 
 A list in Python is like a variable, but instead of storing a single value it stores multiple values. Lists are defined using the square brackets as seen below:
