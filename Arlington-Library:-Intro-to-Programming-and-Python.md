@@ -14,7 +14,7 @@ These will all be building to our final exercise where we'll create a basic Rock
 
 ## 1. Our first Python script
 
-In order to write our script we'll need a code editor to work in. Navigate to the site below:
+In order to write our script we'll need a code editor to work in. Open the link below in a separate tab:
 
 [Replit Python](https://repl.it/languages/python)
 
@@ -381,7 +381,7 @@ As you can see above, to call the randint function we have to reference the modu
 Python has countless modules available online that allow users to do everything from reading files to accessing the web to sending e-mails and more. When approaching a program, make sure to do some Googling to see if anyone has already solved the problem you're working on, it could save you a lot of time.
 
 ### 9.1 Example
-We'll be using the rantint function in our Rock Paper Scissors game in order to generate a random play from the computer. The code below shows how we can do this:
+We'll be using the randint function in our Rock Paper Scissors game in order to generate a random play from the computer. The code below shows how we can do this:
 
 ```
 import random
