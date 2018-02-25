@@ -25,3 +25,14 @@ In order to determine the number of items in a list, we can use the 'len' functi
 
 We see that the length of 3 is printed.
 
+## String functions
+
+## Advanced loops (for loops)
+
+## Dictionaries
+
+## Exception Handling
+
+## File input/output
+
+## User defined functions
