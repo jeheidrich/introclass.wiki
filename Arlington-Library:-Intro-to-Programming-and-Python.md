@@ -188,46 +188,46 @@ Now that we have input from the users, we have to be able to interpret it and ha
 The '==' checks to see if the two values are equal to each other
 ```
 x = 3 # Set the value of the variable x to 3
-x == 3 # This evaluates as True because x is equal to 3
-x == 4 # This evaluates as False because x is not equal to 4
+print(x == 3) # This evaluates as True because x is equal to 3
+print(x == 4) # This evaluates as False because x is not equal to 4
 ```
 This also can be used to compare strings to each other:
 ```
 x = "Hello" # Set the value of the variable x to "Hello"
-x == "Hello" # This evaluates as True because "Hello" is equal to "Hello"
-x == "Hello!" # This evaluates to False because the second "Hello!" has an additional exclamation point
+print(x == "Hello") # This evaluates as True because "Hello" is equal to "Hello"
+print(x == "Hello!") # This evaluates to False because the second "Hello!" has an additional exclamation point
 ```
 The '>' checks to see if the left value is greater than the right value
 ```
 x = 4 # Set the value of the variable x to 4
-x > 3 # This evaluates as True because x is greater than 3
-x > 5 # This evaluates as False because x is not greater than 5
+print(x > 3) # This evaluates as True because x is greater than 3
+print(x > 5) # This evaluates as False because x is not greater than 5
 ```
 The '<' checks to see if the left value is less than the right value
 ```
 x = 4 # Set the value of the variable x to 4
-x < 5 # This evaluates as True because x is less than 5
-x < 3 # This evaluates as False because x is not less than 3
+print(x < 5) # This evaluates as True because x is less than 5
+print(x < 3) # This evaluates as False because x is not less than 3
 ```
 The '>=' checks to see if the left value is greater than or equal to the right value
 ```
 x = 4 # Set the value of the variable x to 4
-x > 4 # This evaluates as False because x is not greater than 4
-x >= 4 # This evaluates as True because x is greater than or equal to 4
+print(x > 4) # This evaluates as False because x is not greater than 4
+print(x >= 4) # This evaluates as True because x is greater than or equal to 4
 ```
 
 The '>=' checks to see if the left value is less than or equal to the right value
 ```
 x = 4 # Set the value of the variable x to 4
-x < 4 # This evaluates as False because x is not less than 4
-x <= 4 # This evaluates as True because x is less than or equal to 4
+print(x < 4) # This evaluates as False because x is not less than 4
+print(x <= 4) # This evaluates as True because x is less than or equal to 4
 ```
 
 Finally, the 'not' operator reverses a comparator, for instance:
 ```
 x = 2 # Set the value of the variable x to 2
-x == 2 # This evaluates to True because x is equal to 2
-not x == 2 # This evaluates as False because the 'not' operator switches the True to False
+print(x == 2) # This evaluates to True because x is equal to 2
+print(not x == 2) # This evaluates as False because the 'not' operator switches the True to False
 ```
 
 Try printing a few of the above statements to get a feel for how these operators work.
