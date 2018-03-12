@@ -250,7 +250,7 @@ Note the colons at the end of the 'if' line. This is to tell Python that the nex
 
 ```
 user_input = raw_input("Please enter the number 10: ")
-if user_input == str(10):
+if int(user_input) == 10:
 print("Correct Input")
 ```
 
@@ -260,7 +260,7 @@ The 'if' statement also has a counterpart called the 'else' statement, an exampl
 
 ```
 user_input = raw_input("Please enter the number 10: ")
-if user_input == str(10):
+if int(user_input) == 10:
     print("Correct Input")
 else:
     print("Incorrect Input")
@@ -320,7 +320,7 @@ Loops are an important part of programming. A loop is a way to run the same sect
 
 ```
 user_input = ""
-while not user_input == str(10):
+while not int(user_input) == 10:
     user_input = raw_input("Enter the number 10 to stop the loop: ")
 ```
 
