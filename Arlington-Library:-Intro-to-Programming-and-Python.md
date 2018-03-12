@@ -577,3 +577,5 @@ while not user_choice == "Quit":
     print("You've won " + str(wins) + " games")
     print("You've lost " + str(losses) + " games")
 ```
+
+https://github.com/jeheidrich/introclass/wiki/Arlington-Library:-Intro-to-Programming-and-Python
