@@ -240,7 +240,7 @@ Now that we have user input and comparators we can use these to check the user i
 
 ```
 user_input = raw_input("Please enter the number 10: ")
-if user_input == str(10):
+if int(user_input == 10):
     print("Correct Input")
 ```
 
