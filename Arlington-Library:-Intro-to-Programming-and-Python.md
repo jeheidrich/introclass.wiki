@@ -135,7 +135,7 @@ x = 10
 print(x + 5)
 ```
 
-### 4.1. Exercise
+### 4.2. Exercise
 Given the code below and everything we've learned so far, can you use the two variables below and have your script output the text "Total : 55"
 
 ```
