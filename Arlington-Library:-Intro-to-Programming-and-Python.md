@@ -170,11 +170,11 @@ user_input = raw_input("Please enter a number: ") # Prompt the user for a number
 
 user_input_int = int(user_input) # Convert the input string into an integer
 
-user_input_plus_ten = user_input_int + 10 # Add 10 to the input
+user_input_new = user_input_int + 10 # Add 10 to the input
 
-user_input_plus_ten_string = str(user_input_plus_ten) # Convert the final value to a string for printing
+user_input_string = str(user_input_plus_ten) # Convert the final value to a string for printing
 
-print("The user entered: " + user_input_plus_ten_string) # Print the output
+print("The user entered: " + user_input_string) # Print the output
 ```
 
 This code does the same thing as our code above but it much more readable and much easier to edit. Writing your code in a way that's readable is very important, as it makes it easier to debug and easier for others to understand.
@@ -240,7 +240,7 @@ Now that we have user input and comparators we can use these to check the user i
 
 ```
 user_input = raw_input("Please enter the number 10: ")
-if int(user_input == 10):
+if int(user_input) == 10:
     print("Correct Input")
 ```
 
