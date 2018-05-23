@@ -99,6 +99,18 @@ Knowing this, we can alter our code from above:
 
 What do you see now as your output? This code converts the sum to a __string__ and then combines it with the "Total: " string to give us our output. Since the sum is now a string Python has no problem combining it with the string "Total"
 
+### 3.1. Error Messages
+
+When we ran the first line of code in this section we saw the following error message:
+
+```
+Traceback (most recent call last):
+  File "python", line 1, in <module>
+TypeError: cannot concatenate 'str' and 'int' objects
+```
+
+Error messages in Python can be very helpful for determining what's going wrong in your code. In the message above we see that the error message tells us the line where the error occurred (in this case line 1), and a general description of the error (in this case "cannot concatenate 'str' and 'int' objects"). When you're first starting out with programming you'll likely make a lot of small mistakes, so understanding error messages and using them to help fix your code is an important skill to have.
+
 ## 4. Variables
 
 A variable is a way to store information to make it easier to access or manipulate in the future. In Python, variables are defined using the equal sign:
