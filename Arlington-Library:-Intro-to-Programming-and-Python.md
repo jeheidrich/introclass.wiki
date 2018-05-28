@@ -184,7 +184,7 @@ user_input_int = int(user_input) # Convert the input string into an integer
 
 user_input_new = user_input_int + 10 # Add 10 to the input
 
-user_input_string = str(user_input_plus_ten) # Convert the final value to a string for printing
+user_input_string = str(user_input_new) # Convert the final value to a string for printing
 
 print("The user entered: " + user_input_string) # Print the output
 ```
