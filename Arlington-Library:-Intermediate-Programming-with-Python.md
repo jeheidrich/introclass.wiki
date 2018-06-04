@@ -1,9 +1,12 @@
+## 1. Functions
+We discussed functions in the previous course but they're worth revisiting 
+
 ## 1. Lists 
 A list in Python is like a variable, but instead of storing a single value it stores multiple values. Lists are defined using the square brackets as seen below:
 
 `test_list = []`
 
-In this case, since there's nothing inside the square brackets the list is empty. In order for the list to have values, we need to add values when we define it:
+In this case, since there's nothing inside the square brackets the list is empty. In order for the list to have values, we can add values when we define it:
 
 `test_list = ['a', 'b', 'c']`
 
@@ -24,6 +27,18 @@ In order to determine the number of items in a list, we can use the 'len' functi
 `print(len(test_list))`
 
 We see that the length of 3 is printed.
+
+### 1.1 Altering Lists
+
+Lists can be populated with data when they are created as we saw above, but it's also possible to add data to lists after they've been created. The list below shows a few functions that are useful for altering lists:
+
+```
+test_list.append('d') # Add an item to the end of the list
+test_list.remove('a') # Remove an item from the list
+test_list.insert(0, 'a') # Insert an item into a list, where the first input is the index to insert the item
+```
+
+A full list of functions can be found on the Python website [here](https://docs.python.org/2.7/tutorial/datastructures.html)
 
 ## String functions
 
