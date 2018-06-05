@@ -1,5 +1,41 @@
-## 1. Functions
-We discussed functions in the previous course but they're worth revisiting 
+Lists
+Pull from URL
+    Documentation
+Files
+    Error Handling
+String functions
+For loops
+Dictionaries
+    User defined functions
+
+
+
+## 1. Python documentation
+We discussed functions briefly in the previous course but they're worth revisiting now that we know a little more. Functions are pieces of code that take in data, called inputs, perform some function, and return data to the user, called outputs. Functions can be recognized by their parentheses and a couple functions we've used so far are:
+
+```
+user_input = raw_input("Enter a number")
+
+random_number = random.randint(1, 10)
+```
+
+In these functions, we can see the inputs (inside the parentheses), and the output stored in the variables user_input and random_number respectively. But how do we know what functions exist and what their inputs/outputs are? The answer is documentation.
+
+The link below is the official documentation for the random module:
+
+[Random documentation](https://docs.python.org/2/library/random.html)
+
+And scrolling down, we can find our randint function:
+
+```
+random.randint(a, b)
+Return a random integer N such that a <= N <= b.
+```
+
+As we can see, this documentation shows the number of inputs expected as well as the output of the function. Looking through the rest of documentation we can see all of the other functions in the random module as well as descriptions of their inputs and outputs. 
+
+
+
 
 ## 1. Lists 
 A list in Python is like a variable, but instead of storing a single value it stores multiple values. Lists are defined using the square brackets as seen below:
@@ -54,4 +90,4 @@ A full list of functions can be found on the Python website [here](https://docs.
 
 ## Databases
 
-## Data analysis
+## System functions?
