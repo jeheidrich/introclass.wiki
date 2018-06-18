@@ -172,7 +172,7 @@ For this example, we'll prompt the user to enter a number, add 10 to it, and the
 
 ```
 user_input = raw_input("Please enter a number: ")
-print("The user entered: " + str(int(user_input) + 10))
+print("The user's number plus 10 is: " + str(int(user_input) + 10))
 ```
 
 This code does exactly what we expect it to do, but it's kind of hard to read, so now, for an exercise, we'll re-write this code using variables.
@@ -186,7 +186,7 @@ user_input_new = user_input_int + 10 # Add 10 to the input
 
 user_input_string = str(user_input_new) # Convert the final value to a string for printing
 
-print("The user entered: " + user_input_string) # Print the output
+print("The user's number plus 10 is: " + user_input_string) # Print the output
 ```
 
 This code does the same thing as our code above but it much more readable and much easier to edit. Writing your code in a way that's readable is very important, as it makes it easier to debug and easier for others to understand.
