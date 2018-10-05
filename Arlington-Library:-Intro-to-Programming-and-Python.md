@@ -247,6 +247,11 @@ Try printing a few of the above statements to get a feel for how these operators
 ### 6.1. Exercise
 Prompt the user to enter the number 10. Print out whether or not the user input is equal to 10. Test your script by entering '10' and also entering '5'. Does the script show the correct output?
 
+```
+user_input = raw_input("Please enter the number 10: ") # Prompt the user to enter number 10
+print(user_input ?? 10)
+```
+
 ## 7. Logical Operators
 Now that we have user input and comparators we can use these to check the user input and change the behavior of our script. In order to do that we'll use what's called an __if statement__:
 
