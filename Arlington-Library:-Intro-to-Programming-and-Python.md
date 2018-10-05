@@ -599,7 +599,10 @@ https://github.com/jeheidrich/introclass/wiki/Arlington-Library:-Intro-to-Progra
 
 ## 11. Other examples
 
-This section shows some other examples of Python scripts doing some basic tasks that may be useful for beginning students:
+This section shows some other examples of Python scripts doing some basic tasks that may be useful for beginning students.
+
+### 11.1 Reading a file line by line
+The script below opens a file, reads it line by line, and prints each line. Finally it closes the file.
 
 ```
 # The open function takes the path to a file on your local computer and opens it. 
@@ -621,3 +624,4 @@ while line:
 # Now that we're done, close the file
 f.close()
 ```
+
