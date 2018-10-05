@@ -602,8 +602,10 @@ https://github.com/jeheidrich/introclass/wiki/Arlington-Library:-Intro-to-Progra
 This section shows some other examples of Python scripts doing some basic tasks that may be useful for beginning students:
 
 ```
-# The open function takes the path to a file on your local computer and opens it. In the line below, the "./" at the start indicates that the file is in the same directory as the script you're running. The "r" argument in the function indicates that we will be reading the file
-f = open('./dataFile.txt', 'r')
+# The open function takes the path to a file on your local computer and opens it. 
+# In the line below, the "./" at the start indicates that the file is in the same directory as the script you're running.
+# The "r" argument in the function indicates that we will be reading the file
+f = open("./dataFile.txt", "r")
 
 # The readline function reads the next line from the file. In this case since we just opened the file, it will read the first line and store it in the variable named "line" 
 line = f.readline()
