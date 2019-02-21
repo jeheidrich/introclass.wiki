@@ -76,6 +76,35 @@ test_list.insert(0, 'a') # Insert an item into a list, where the first input is 
 
 A full list of functions can be found on the Python website [here](https://docs.python.org/2.7/tutorial/datastructures.html)
 
+## Dictionaries
+Lists are useful for storing multiple pieces of data in a specific order, but there are other ways to store multiple pieces of data that can be more useful. For example, imagine storing names and phone numbers for multiple people. Using lists, it may look something like this:
+
+```
+nameList = ['Joe', 'Josephine', 'Jose']
+phoneNumberList = ['111-111-1111', '222-222-2222', '333-333-3333']
+```
+In order to find Jose's phone number you would need to step through nameList, determine the index of 'Jose', then pull the item from phoneNumberList to determine the phone number. For situations like this, Python has an easier solution called a dictionary:
+
+```
+phoneNumberDict = {}
+phoneNumberDict['Joe'] = '111-111-1111'
+phoneNumberDict['Josephine'] = '222-222-2222'
+phoneNumberDict['Jose'] = '333-333-3333'
+```
+
+Dictionaries allow you relate data in what's called a key-value pair. What this means is a certain key (in this case the name) is associated with a certain value (in this case a phone number). To access the data associated with a certain key, you use the syntax below:
+
+```
+print(phoneNumberDict['Joe']
+```
+
+The code above prints the value associated with the key 'Joe'. The code below shows how to determine the all of the keys in a dictionary as well as their associated values.
+
+```
+for key in phoneNumberDict.keys():
+    print key + ':' + phoneNumberDict[key]
+```
+
 ## String functions
 
 ## Advanced loops (for loops)
