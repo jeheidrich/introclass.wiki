@@ -149,6 +149,28 @@ More information on error handling can be found on the Python website [here](htt
 ## File input/output
 
 ## User defined functions
+We spoke briefly about functions in the previous course but they're worth revisiting as they are foundational in modern programming. 
+
+As mentioned, a function can generally be recognized by parentheses as in the print() function or the input() function. To expand on how functions work, we can talk about inputs and outputs. Inputs to functions, also called arguments, are data passed in to the function that the function uses. Outputs are any data returned to the user once the function is complete. 
+
+A good way to understand how exactly functions work is to create one of our own. For simplicity, we'll create a function that adds two numbers together and gives the user the total. In Python we do this using the following syntax:
+
+```
+def addition(number_one, number_two):
+    total = number_one + number_two
+    return total
+```
+
+In the code above we see the input arguments, in this case 'number_one' and 'number_two'. The next line of code adds the two values together, and the third line returns the total value to the user. Now we can use this function as we would any other function:
+
+```
+def addition(number_one, number_two):
+    total = number_one + number_two
+    return total
+
+total = addition(5, 10)
+print(total)
+```
 
 ## Databases
 
