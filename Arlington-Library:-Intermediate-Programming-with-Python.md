@@ -148,6 +148,8 @@ More information on error handling can be found on the Python website [here](htt
 
 ## File input/output
 
+
+
 ## User defined functions
 We spoke briefly about functions in the previous course but they're worth revisiting as they are foundational in modern programming. 
 
@@ -172,6 +174,14 @@ total = addition(5, 10)
 print(total)
 ```
 
+Running this code, what do we see? This function does exactly what the '+' symbol does but it allows us to see how functions are defined and how they work. 
+
+Functions can be as simple or complex as needed, and can take in as many arguments and return as many outputs as needed. 
+
+More information on error handling can be found on the Python website [here](https://docs.python.org/3/tutorial/controlflow.html#defining-functions)
+
 ## Databases
 
-## System functions?
+## System functions
+
+
