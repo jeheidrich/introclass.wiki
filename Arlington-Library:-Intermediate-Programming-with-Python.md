@@ -76,6 +76,23 @@ test_list.insert(0, 'a') # Insert an item into a list, where the first input is 
 
 A full list of functions can be found on the Python website [here](https://docs.python.org/2.7/tutorial/datastructures.html)
 
+### 1.2 Lists and For Loops
+For loops are a useful way to access data in a list in an ordered fashion. The code below steps through a list and prints out each item:
+
+```
+for i in range(len(test_list)):
+    print(test_list[i])
+```
+
+We can see that running this code prints out the items in our list in order. One thing to note, for the range() function, if only one input is given, the first input is assumed to be zero. For loops can be used in a slightly simpler way with list using the syntax below:
+
+```
+for item in test_list:
+    print(item)
+```
+
+This functions the same was as the loop above but is a little cleaner to work with.
+
 ## Dictionaries
 Lists are useful for storing multiple pieces of data in a specific order, but there are other ways to store multiple pieces of data that can be more useful. For example, imagine storing names and phone numbers for multiple people. Using lists, it may look something like this:
 
@@ -95,7 +112,7 @@ phoneNumberDict['Jose'] = '333-333-3333'
 Dictionaries allow you relate data in what's called a key-value pair. What this means is a certain key (in this case the name) is associated with a certain value (in this case a phone number). To access the data associated with a certain key, you use the syntax below:
 
 ```
-print(phoneNumberDict['Joe']
+print(phoneNumberDict['Joe'])
 ```
 
 The code above prints the value associated with the key 'Joe'. The code below shows how to determine the all of the keys in a dictionary as well as their associated values.
@@ -105,13 +122,23 @@ for key in phoneNumberDict.keys():
     print key + ':' + phoneNumberDict[key]
 ```
 
-## String functions
-
-## Advanced loops (for loops)
-
-## Dictionaries
+In this case, phoneNumberDict.keys() returns a list of the keys in the dictionary and we step through it using the for loop.
 
 ## Exception Handling
+In the exercises we've worked so far, whenever we've come across an error our program has stopped completely and an error has been displayed. This can be frustrating as sometimes, an error doesn't necessarily mean the rest of the program can't run. Luckily, Python has functionality that allows for errors to be 'caught' and handled accordingly. Below is an example of something called a try...except statement:
+
+```
+try:
+    print(test_variable)
+except Exception as err:
+    print('Exception Caught')
+    print(err)
+```
+
+
+
+## String functions
+
 
 ## File input/output
 
