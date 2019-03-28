@@ -74,7 +74,7 @@ test_list.remove('a') # Remove an item from the list
 test_list.insert(0, 'a') # Insert an item into a list, where the first input is the index to insert the item
 ```
 
-A full list of functions can be found on the Python website [here](https://docs.python.org/2.7/tutorial/datastructures.html)
+More information on lists can be found on the Python website [here](https://docs.python.org/3/tutorial/datastructures.html)
 
 ### 1.2 Lists and For Loops
 For loops are a useful way to access data in a list in an ordered fashion. The code below steps through a list and prints out each item:
@@ -124,6 +124,8 @@ for key in phoneNumberDict.keys():
 
 In this case, phoneNumberDict.keys() returns a list of the keys in the dictionary and we step through it using the for loop.
 
+More information on dictionaries can be found on the Python website [here](https://docs.python.org/3/tutorial/datastructures.html#dictionaries)
+
 ## Exception Handling
 In the exercises we've worked so far, whenever we've come across an error our program has stopped completely and an error has been displayed. This can be frustrating as sometimes, an error doesn't necessarily mean the rest of the program can't run. Luckily, Python has functionality that allows for errors to be 'caught' and handled accordingly. Below is an example of something called a try...except statement:
 
@@ -133,9 +135,13 @@ try:
 except Exception as err:
     print('Exception Caught')
     print(err)
+
+print('Finished Script')
 ```
 
+Running the code above, we see 'Exception Caught' printed as well as the output of the error message. Finally, we see the text 'Finished Script' printed, meaning that the code didn't stop when the exception occurred. This is a simple example of a try catch statement but understanding how they work is essential for many coding tasks, especially in cases where you may be unsure of the data you're working with. When querying a website or reading a new file, try...except statements allow you to handle problems in the data without completely halting your script.
 
+More information on error handling can be found on the Python website [here](https://docs.python.org/3/tutorial/errors.html)
 
 ## String functions
 
