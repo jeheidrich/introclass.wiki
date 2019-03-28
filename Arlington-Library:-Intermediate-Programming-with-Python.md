@@ -34,8 +34,7 @@ Return a random integer N such that a <= N <= b.
 
 As we can see, this documentation shows the number of inputs expected as well as the output of the function. Looking through the rest of documentation we can see all of the other functions in the random module as well as descriptions of their inputs and outputs. 
 
-
-
+The Python website has documentation for all of it's built in functionality, and in general external modules will have their own documentation to allow users to understand the functionality provided with the module.
 
 ## 1. Lists 
 A list in Python is like a variable, but instead of storing a single value it stores multiple values. Lists are defined using the square brackets as seen below:
@@ -147,8 +146,7 @@ More information on error handling can be found on the Python website [here](htt
 
 
 ## File input/output
-
-
+Being able to read/write to a file is another fundamental skill in programming. 
 
 ## User defined functions
 We spoke briefly about functions in the previous course but they're worth revisiting as they are foundational in modern programming. 
