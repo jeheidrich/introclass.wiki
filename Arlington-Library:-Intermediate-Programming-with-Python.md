@@ -176,7 +176,7 @@ Running this code, what do we see? This function does exactly what the '+' symbo
 
 Functions can be as simple or complex as needed, and can take in as many arguments and return as many outputs as needed. 
 
-More information on error handling can be found on the Python website [here](https://docs.python.org/3/tutorial/controlflow.html#defining-functions)
+More information on user defined functions can be found on the Python website [here](https://docs.python.org/3/tutorial/controlflow.html#defining-functions)
 
 ## Databases
 
