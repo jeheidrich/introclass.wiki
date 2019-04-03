@@ -148,6 +148,8 @@ More information on error handling can be found on the Python website [here](htt
 ## File input/output
 Being able to read/write to a file is another fundamental skill in programming. 
 
+
+
 ## User defined functions
 We spoke briefly about functions in the previous course but they're worth revisiting as they are foundational in modern programming. 
 
