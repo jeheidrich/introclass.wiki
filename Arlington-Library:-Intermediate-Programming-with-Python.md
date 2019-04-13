@@ -142,13 +142,34 @@ Running the code above, we see 'Exception Caught' printed as well as the output 
 
 More information on error handling can be found on the Python website [here](https://docs.python.org/3/tutorial/errors.html)
 
-## String functions
-
-
 ## File input/output
-Being able to read/write to a file is another fundamental skill in programming. 
+Being able to read/write to a file is another fundamental skill in programming. The 'open' function is the primary function used in reading from and writing to files. 'open' takes in two arguments, the name of the file and the mode for which we're using the file, typically either read ('r') or write ('w'), and returns a 'file' object.
 
+```
+f = open('test_file.txt', 'w')
 
+print(f)
+
+f.write('This is our test text')
+
+f.close()
+```
+
+This will write the text 'This is our test text' to the file 'test_file.txt' and save it. Once the file is written, we can access it again using the open function. The snippet of code below shows a second way to read from a file. It's not as intuitive but doesn't require us to close the file when we're done with it:
+
+```
+with open('test_file.txt', 'r') as f:
+    file_contents = f.read()
+
+print(file_contents)
+```
+
+Running this, we see the text 'This is our test text' displayed. This text was read from the file we created.
+
+Information on how to read/write from files can be found on the Python website [here](https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files)
+
+## System functions
+In the last section we were able to create a file and write data to it, but how do we know where that data is saved? Python provides the ability 
 
 ## User defined functions
 We spoke briefly about functions in the previous course but they're worth revisiting as they are foundational in modern programming. 
