@@ -168,8 +168,22 @@ Running this, we see the text 'This is our test text' displayed. This text was r
 
 Information on how to read/write from files can be found on the Python website [here](https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files)
 
-## System functions
-In the last section we were able to create a file and write data to it, but how do we know where that data is saved? Python provides the ability 
+## Operating system functions
+In the last section we were able to create a file and write data to it, but how do we know where that data is saved? Python provides the ability to interact with our operating system, from simple things like listing the current working directory and the files in it to creating directories, moving files around, and running system commands. The code below prints the current working directory and the list of files in that directory
+
+```
+import os
+
+## Print the current working directory
+print(os.getcwd())
+
+## Print the contents of the directory we're working in. 
+print(os.listdir())
+```
+
+In the list of items in the directory, we can see the test file we just created. 
+
+More information on user defined functions can be found on the Python website [here](https://docs.python.org/3/library/os.html)
 
 ## User defined functions
 We spoke briefly about functions in the previous course but they're worth revisiting as they are foundational in modern programming. 
@@ -201,8 +215,6 @@ Functions can be as simple or complex as needed, and can take in as many argumen
 
 More information on user defined functions can be found on the Python website [here](https://docs.python.org/3/tutorial/controlflow.html#defining-functions)
 
-## Databases
-
-## System functions
+## Querying websites
 
 
