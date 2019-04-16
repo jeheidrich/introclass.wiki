@@ -1,14 +1,12 @@
-Lists
-Pull from URL
-    Documentation
-Files
-    Error Handling
-String functions
-For loops
-Dictionaries
-    User defined functions
-
-
+The purpose of this course is to build upon the concepts taught in the intro course and cover more advanced but still fundamental concepts in Python as well as programming in general. By the end of the class students will hopefully have enough knowledge to write basic programs as well as understand documentation enough to learn more on their own. The class will cover the following topics:
+* Documentation
+* Lists
+* Dictionaries
+* Exception Handling
+* File Input/Output
+* Operating System Functions
+* User Defined Functions
+These sections will contain basic snippets of code and some minor examples to show students how the code might look. At the end of the lesson, we'll go over some more in-depth examples to understand how these concepts can be combined to do some powerful things.
 
 ## 1. Python documentation
 We discussed functions briefly in the previous course but they're worth revisiting now that we know a little more. Functions are pieces of code that take in data, called inputs, perform some function, and return data to the user, called outputs. Functions can be recognized by their parentheses and a couple functions we've used so far are:
@@ -36,7 +34,7 @@ As we can see, this documentation shows the number of inputs expected as well as
 
 The Python website has documentation for all of it's built in functionality, and in general external modules will have their own documentation to allow users to understand the functionality provided with the module.
 
-## 1. Lists 
+## 2. Lists 
 A list in Python is like a variable, but instead of storing a single value it stores multiple values. Lists are defined using the square brackets as seen below:
 
 `test_list = []`
@@ -63,7 +61,7 @@ In order to determine the number of items in a list, we can use the 'len' functi
 
 We see that the length of 3 is printed.
 
-### 1.1 Altering Lists
+### 2.1 Altering Lists
 
 Lists can be populated with data when they are created as we saw above, but it's also possible to add data to lists after they've been created. The list below shows a few functions that are useful for altering lists:
 
@@ -75,7 +73,7 @@ test_list.insert(0, 'a') # Insert an item into a list, where the first input is 
 
 More information on lists can be found on the Python website [here](https://docs.python.org/3/tutorial/datastructures.html)
 
-### 1.2 Lists and For Loops
+### 2.2 Lists and For Loops
 For loops are a useful way to access data in a list in an ordered fashion. The code below steps through a list and prints out each item:
 
 ```
@@ -92,7 +90,7 @@ for item in test_list:
 
 This functions the same was as the loop above but is a little cleaner to work with.
 
-## Dictionaries
+## 3. Dictionaries
 Lists are useful for storing multiple pieces of data in a specific order, but there are other ways to store multiple pieces of data that can be more useful. For example, imagine storing names and phone numbers for multiple people. Using lists, it may look something like this:
 
 ```
@@ -118,14 +116,19 @@ The code above prints the value associated with the key 'Joe'. The code below sh
 
 ```
 for key in phoneNumberDict.keys():
-    print key + ':' + phoneNumberDict[key]
+    print(key + ':' + phoneNumberDict[key])
 ```
 
-In this case, phoneNumberDict.keys() returns a list of the keys in the dictionary and we step through it using the for loop.
+In this case, phoneNumberDict.keys() returns a list of the keys in the dictionary and we step through it using the for loop. To loop through values, the code below can be used:
+
+```
+for val in phoneNumberDict.values():
+    print(val)
+```
 
 More information on dictionaries can be found on the Python website [here](https://docs.python.org/3/tutorial/datastructures.html#dictionaries)
 
-## Exception Handling
+## 4. Exception Handling
 In the exercises we've worked so far, whenever we've come across an error our program has stopped completely and an error has been displayed. This can be frustrating as sometimes, an error doesn't necessarily mean the rest of the program can't run. Luckily, Python has functionality that allows for errors to be 'caught' and handled accordingly. Below is an example of something called a try...except statement:
 
 ```
@@ -142,7 +145,7 @@ Running the code above, we see 'Exception Caught' printed as well as the output 
 
 More information on error handling can be found on the Python website [here](https://docs.python.org/3/tutorial/errors.html)
 
-## File input/output
+## 5. File input/output
 Being able to read/write to a file is another fundamental skill in programming. The 'open' function is the primary function used in reading from and writing to files. 'open' takes in two arguments, the name of the file and the mode for which we're using the file, typically either read ('r') or write ('w'), and returns a 'file' object.
 
 ```
@@ -163,13 +166,22 @@ with open('test_file.txt', 'r') as f:
 
 print(file_contents)
 ```
-
 Running this, we see the text 'This is our test text' displayed. This text was read from the file we created.
+
+Another useful function to know is the 'readlines()' function. This returns a list where each item in the list is a single line in the file: 
+
+```
+with open('test_file.txt', 'r') as f:
+    file_contents = f.readlines()
+
+for line in f.readlines():
+    print(line)
+```
 
 Information on how to read/write from files can be found on the Python website [here](https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files)
 
-## Operating system functions
-In the last section we were able to create a file and write data to it, but how do we know where that data is saved? Python provides the ability to interact with our operating system, from simple things like listing the current working directory and the files in it to creating directories, moving files around, and running system commands. The code below prints the current working directory and the list of files in that directory
+## 5.1 Operating system functions
+Above we were able to create a file and write data to it, but how do we know where that data is saved? Python provides the ability to interact with our operating system, from simple things like listing the current working directory and the files in it to creating directories, moving files around, and running system commands. The code below prints the current working directory and the list of files in that directory
 
 ```
 import os
@@ -185,7 +197,7 @@ In the list of items in the directory, we can see the test file we just created.
 
 More information on user defined functions can be found on the Python website [here](https://docs.python.org/3/library/os.html)
 
-## User defined functions
+## 6. User defined functions
 We spoke briefly about functions in the previous course but they're worth revisiting as they are foundational in modern programming. 
 
 As mentioned, a function can generally be recognized by parentheses as in the print() function or the input() function. To expand on how functions work, we can talk about inputs and outputs. Inputs to functions, also called arguments, are data passed in to the function that the function uses. Outputs are any data returned to the user once the function is complete. 
