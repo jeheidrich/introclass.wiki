@@ -282,6 +282,9 @@ Functions can be as simple or complex as needed, and can take in as many argumen
 
 More information on user defined functions can be found on the Python website [here](https://docs.python.org/3/tutorial/controlflow.html#defining-functions)
 
-## Querying websites
+## Advanced Examples
+This section has a few samples that use the concepts we learned above to create some more complex scripts that could be useful.
+
+Prior to the class I uploaded a text document with 500 wine reviews to this website. Using a module called 'requests' we can read that text file from the web and write it into a text document. Once 
 
 
