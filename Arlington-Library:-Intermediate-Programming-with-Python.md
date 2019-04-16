@@ -13,8 +13,10 @@ These sections will contain basic snippets of code and some minor examples to sh
 We discussed functions briefly in the previous course but they're worth revisiting now that we know a little more. Functions are pieces of code that take in data, called inputs, perform some function, and return data to the user, called outputs. Functions can be recognized by their parentheses and a couple functions we've used so far are:
 
 ```
+# Prompt the user to enter a number
 user_input = raw_input("Enter a number")
 
+# Generate a random number between 1 and 10
 random_number = random.randint(1, 10)
 ```
 
