@@ -95,6 +95,7 @@ More information on lists can be found on the Python website [here](https://docs
 For loops are a useful way to access data in a list in an ordered fashion. The code below steps through a list and prints out each item:
 
 ```
+# Loop through the items in a list
 for i in range(len(test_list)):
     print(test_list[i])
 ```
@@ -102,6 +103,7 @@ for i in range(len(test_list)):
 We can see that running this code prints out the items in our list in order. One thing to note, for the range() function, if only one input is given, the first input is assumed to be zero. For loops can be used in a slightly simpler way with list using the syntax below:
 
 ```
+# Loop through the items in a list, part two
 for item in test_list:
     print(item)
 ```
@@ -118,7 +120,10 @@ phoneNumberList = ['111-111-1111', '222-222-2222', '333-333-3333']
 In order to find Jose's phone number you would need to step through nameList, determine the index of 'Jose', then pull the item from phoneNumberList to determine the phone number. For situations like this, Python has an easier solution called a dictionary:
 
 ```
+# Define an empty dictionary
 phoneNumberDict = {}
+
+# Populate the dictionary with keys and values
 phoneNumberDict['Joe'] = '111-111-1111'
 phoneNumberDict['Josephine'] = '222-222-2222'
 phoneNumberDict['Jose'] = '333-333-3333'
@@ -127,12 +132,14 @@ phoneNumberDict['Jose'] = '333-333-3333'
 Dictionaries allow you relate data in what's called a key-value pair. What this means is a certain key (in this case the name) is associated with a certain value (in this case a phone number). To access the data associated with a certain key, you use the syntax below:
 
 ```
+# Print the value associated with the key 'Joe'
 print(phoneNumberDict['Joe'])
 ```
 
 The code above prints the value associated with the key 'Joe'. The code below shows how to determine the all of the keys in a dictionary as well as their associated values.
 
 ```
+# Display all keys and values in a dictionary
 for key in phoneNumberDict.keys():
     print(key + ':' + phoneNumberDict[key])
 ```
@@ -140,6 +147,7 @@ for key in phoneNumberDict.keys():
 In this case, phoneNumberDict.keys() returns a list of the keys in the dictionary and we step through it using the for loop. To loop through values, the code below can be used:
 
 ```
+# Display all values in a dictionary
 for val in phoneNumberDict.values():
     print(val)
 ```
@@ -150,12 +158,17 @@ More information on dictionaries can be found on the Python website [here](https
 In the exercises we've worked so far, whenever we've come across an error our program has stopped completely and an error has been displayed. This can be frustrating as sometimes, an error doesn't necessarily mean the rest of the program can't run. Luckily, Python has functionality that allows for errors to be 'caught' and handled accordingly. Below is an example of something called a try...except statement:
 
 ```
+# Try statement
 try:
+    # This will cause an error because 'test_variable' is not defined
     print(test_variable)
+# Catch the exception
 except Exception as err:
+    # Display the error
     print('Exception Caught')
     print(err)
 
+# Display finished
 print('Finished Script')
 ```
 
@@ -167,21 +180,28 @@ More information on error handling can be found on the Python website [here](htt
 Being able to read/write to a file is another fundamental skill in programming. The 'open' function is the primary function used in reading from and writing to files. 'open' takes in two arguments, the name of the file and the mode for which we're using the file, typically either read ('r') or write ('w'), and returns a 'file' object.
 
 ```
+# Open the file
 f = open('test_file.txt', 'w')
 
+# Display the file object
 print(f)
 
+# Write text into our file
 f.write('This is our test text')
 
+# Close the file
 f.close()
 ```
 
 This will write the text 'This is our test text' to the file 'test_file.txt' and save it. Once the file is written, we can access it again using the open function. The snippet of code below shows a second way to read from a file. It's not as intuitive but doesn't require us to close the file when we're done with it:
 
 ```
+# Open the file
 with open('test_file.txt', 'r') as f:
+    # Read the file contents
     file_contents = f.read()
 
+# Display the contents of the file
 print(file_contents)
 ```
 Running this, we see the text 'This is our test text' displayed. This text was read from the file we created.
@@ -189,25 +209,31 @@ Running this, we see the text 'This is our test text' displayed. This text was r
 Another useful function to know is the 'readlines()' function. This returns a list where each item in the list is a single line in the file: 
 
 ```
+# Open the file
 with open('test_file.txt', 'r') as f:
+    # Read the contents of the file into a list
     file_contents = f.readlines()
 
+# Loop through the list of lines
 for line in f.readlines():
+    # Print each line
     print(line)
 ```
 
 Information on how to read/write from files can be found on the Python website [here](https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files)
 
 ## 5.1 Operating system functions
-Above we were able to create a file and write data to it, but how do we know where that data is saved? Python provides the ability to interact with our operating system, from simple things like listing the current working directory and the files in it to creating directories, moving files around, and running system commands. The code below prints the current working directory and the list of files in that directory
+Above we were able to create a file and write data to it, but how do we know where that data is saved? Python provides the ability to interact with our operating system, from simple things like listing the current working directory and the files in it to creating directories, moving files around, and running system commands. The code below prints the current working directory and the list of files in th
+at directory
 
 ```
+# The os package is included with Python by default but isn't automatically imported, so we have to import it now
 import os
 
-## Print the current working directory
+# Print the current working directory
 print(os.getcwd())
 
-## Print the contents of the directory we're working in. 
+# Print the contents of the directory we're working in. 
 print(os.listdir())
 ```
 
@@ -223,19 +249,30 @@ As mentioned, a function can generally be recognized by parentheses as in the pr
 A good way to understand how exactly functions work is to create one of our own. For simplicity, we'll create a function that adds two numbers together and gives the user the total. In Python we do this using the following syntax:
 
 ```
+# Define a new function
 def addition(number_one, number_two):
+    # Add the two inputs together
     total = number_one + number_two
+    
+    # Return the total
     return total
 ```
 
 In the code above we see the input arguments, in this case 'number_one' and 'number_two'. The next line of code adds the two values together, and the third line returns the total value to the user. Now we can use this function as we would any other function:
 
 ```
+# Define a new function
 def addition(number_one, number_two):
+    # Add the two inputs together
     total = number_one + number_two
+    
+    # Return the total
     return total
 
+# Call the new function
 total = addition(5, 10)
+
+# Print the total
 print(total)
 ```
 
