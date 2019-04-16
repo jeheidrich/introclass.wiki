@@ -142,7 +142,7 @@ except Exception as err:
 print('Finished Script')
 ```
 
-Running the code above, we see 'Exception Caught' printed as well as the output of the error message. Finally, we see the text 'Finished Script' printed, meaning that the code didn't stop when the exception occurred. This is a simple example of a try catch statement but understanding how they work is essential for many coding tasks, especially in cases where you may be unsure of the data you're working with. When querying a website or reading a new file, try...except statements allow you to handle problems in the data without completely halting your script.
+Running the code above, we see 'Exception Caught' printed as well as the output of the error message. Finally, we see the text 'Finished Script' printed, meaning that the code didn't stop when the exception occurred. This is a simple example of a try catch statement but understanding how they work is essential for many coding tasks, especially in cases where you may be unsure of the data you're working with. When querying a website or reading a new file, try...except statements allow you to handle problems in the data without completely halting your script. 
 
 More information on error handling can be found on the Python website [here](https://docs.python.org/3/tutorial/errors.html)
 
