@@ -319,12 +319,25 @@ More information on user defined functions can be found on the Python website [h
 Querying a website can be very complex but luckily Python has a module that makes it simple to do a basic query of a website. The module we'll be using is called the 'requests' module, and the primary function we'll use is the 'get' function:
 
 ```
+# Import the requests module
 import requests
 
-website = requests.get("https://www.google.com")
+# Ping the website
+response = requests.get("https://www.google.com")
 
-print website
+# Display the response
+print(response)
 ```
+This response is a standard HTTP response, with 200 meaning the request was successful. If for some reason the request number was different we could find what different responses mean online but the response code isn't really what we want, we want the content of the site. We can get this using the 'text' property of the response:
+
+```
+# Print the contents of the website
+print(response.text)
+```
+This displays the HTML representation of the website. This by itself isn't too useful to look at but it's a good example of how simple it can be to pull information from a website. In a later example we'll see how this can be used more effectively.
+
+More information on the 'requests' module can be found [here]
+http://docs.python-requests.org/en/master/user/quickstart/
 
 ## Advanced Examples
 This section has a few samples that use the concepts we learned above to create some more complex scripts that could be useful.
