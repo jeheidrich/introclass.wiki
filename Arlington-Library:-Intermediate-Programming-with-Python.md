@@ -6,7 +6,7 @@ The purpose of this course is to build upon the concepts taught in the intro cou
 * File Input/Output
 * Operating System Functions
 * User Defined Functions
-* Getting data from websites
+* Pulling data from websites
 
 These sections will contain basic snippets of code and some minor examples to show students how the code might look. At the end of the lesson, we'll go over some more in-depth examples to understand how these concepts can be combined to do some powerful things.
 
@@ -110,6 +110,38 @@ for item in test_list:
 ```
 
 This functions the same was as the loop above but is a little cleaner to work with.
+
+### 2.3 Additional list functions
+In addition to the functionality covered above, there are a couple more useful things to know with regards to lists:
+
+The 'in' operator determines whether an item is in a list:
+
+```
+# Define a list pre-populated with values
+test_list = ['a', 'b', 'c']
+
+# Check if 'a' is in the list
+if 'a' in test_list:
+    print('Item is in list')
+```
+This allows us to quickly check whether or not an item is in a list.
+
+Finally, a function that we'll use later is the split function. When called on a string, it splits the string into a list using the given separator. For example, if we have a comma separated string, we can use the code below to split it into a list object:
+
+```
+# Import the string module
+import string
+
+# Define our comma separated string
+comma_string = 'a,b,c'
+
+# Split the string into a list
+string_list = string.split(comma_string, ',')
+
+# Display the resulting list
+print(string_list)
+```
+This can be very helpful and is something we'll use in the exercises later.
 
 ## 3. Dictionaries
 Lists are useful for storing multiple pieces of data in a specific order, but there are other ways to store multiple pieces of data that can be more useful. For example, imagine storing names and phone numbers for multiple people. Using lists, it may look something like this:
@@ -282,6 +314,17 @@ Running this code, what do we see? This function does exactly what the '+' symbo
 Functions can be as simple or complex as needed, and can take in as many arguments and return as many outputs as needed. 
 
 More information on user defined functions can be found on the Python website [here](https://docs.python.org/3/tutorial/controlflow.html#defining-functions)
+
+## Pulling data from a website
+Querying a website can be very complex but luckily Python has a module that makes it simple to do a basic query of a website. The module we'll be using is called the 'requests' module, and the primary function we'll use is the 'get' function:
+
+```
+import requests
+
+website = requests.get("https://www.google.com")
+
+print website
+```
 
 ## Advanced Examples
 This section has a few samples that use the concepts we learned above to create some more complex scripts that could be useful.
