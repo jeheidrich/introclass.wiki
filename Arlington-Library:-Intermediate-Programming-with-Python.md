@@ -187,29 +187,7 @@ for val in phoneNumberDict.values():
 
 More information on dictionaries can be found on the Python website [here](https://docs.python.org/3/tutorial/datastructures.html#dictionaries)
 
-## 4. Exception Handling
-In the exercises we've worked so far, whenever we've come across an error our program has stopped completely and an error has been displayed. This can be frustrating as sometimes, an error doesn't necessarily mean the rest of the program can't run. Luckily, Python has functionality that allows for errors to be 'caught' and handled accordingly. Below is an example of something called a try...except statement:
-
-```
-# Try statement
-try:
-    # This will cause an error because 'test_variable' is not defined
-    print(test_variable)
-# Catch the exception
-except Exception as err:
-    # Display the error
-    print('Exception Caught')
-    print(err)
-
-# Display finished
-print('Finished Script')
-```
-
-Running the code above, we see 'Exception Caught' printed as well as the output of the error message. Finally, we see the text 'Finished Script' printed, meaning that the code didn't stop when the exception occurred. This is a simple example of a try catch statement but understanding how they work is essential for many coding tasks, especially in cases where you may be unsure of the data you're working with. When querying a website or reading a new file, try...except statements allow you to handle problems in the data without completely halting your script. 
-
-More information on error handling can be found on the Python website [here](https://docs.python.org/3/tutorial/errors.html)
-
-## 5. File input/output
+## 4. File input/output
 Being able to read/write to a file is another fundamental skill in programming. The 'open' function is the primary function used in reading from and writing to files. 'open' takes in two arguments, the name of the file and the mode for which we're using the file, typically either read ('r') or write ('w'), and returns a 'file' object.
 
 ```
@@ -255,7 +233,7 @@ for line in f.readlines():
 
 Information on how to read/write from files can be found on the Python website [here](https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files)
 
-## 5.1 Operating system functions
+## 4.1 Operating system functions
 Above we were able to create a file and write data to it, but how do we know where that data is saved? Python provides the ability to interact with our operating system, from simple things like listing the current working directory and the files in it to creating directories, moving files around, and running system commands. The code below prints the current working directory and the list of files in th
 at directory
 
@@ -273,6 +251,31 @@ print(os.listdir())
 In the list of items in the directory, we can see the test file we just created. 
 
 More information on user defined functions can be found on the Python website [here](https://docs.python.org/3/library/os.html)
+
+## Example 1. 
+When the latest season of Game of Thrones was about to come out, some friends and I started speculating on what might happen in the season. We thought it could be a fun to come up with a list of possible scenarios and a list of characters and create a grid, kind of like Superbowl Squares. Each grid square would be assigned to a person and as the season progressed, if the scenario happened to the character, the person who had that grid square would get a point:
+
+## 5. Exception Handling
+In the exercises we've worked so far, whenever we've come across an error our program has stopped completely and an error has been displayed. This can be frustrating as sometimes, an error doesn't necessarily mean the rest of the program can't run. Luckily, Python has functionality that allows for errors to be 'caught' and handled accordingly. Below is an example of something called a try...except statement:
+
+```
+# Try statement
+try:
+    # This will cause an error because 'test_variable' is not defined
+    print(test_variable)
+# Catch the exception
+except Exception as err:
+    # Display the error
+    print('Exception Caught')
+    print(err)
+
+# Display finished
+print('Finished Script')
+```
+
+Running the code above, we see 'Exception Caught' printed as well as the output of the error message. Finally, we see the text 'Finished Script' printed, meaning that the code didn't stop when the exception occurred. This is a simple example of a try catch statement but understanding how they work is essential for many coding tasks, especially in cases where you may be unsure of the data you're working with. When querying a website or reading a new file, try...except statements allow you to handle problems in the data without completely halting your script. 
+
+More information on error handling can be found on the Python website [here](https://docs.python.org/3/tutorial/errors.html)
 
 ## 6. User defined functions
 We spoke briefly about functions in the previous course but they're worth revisiting as they are foundational in modern programming. 
