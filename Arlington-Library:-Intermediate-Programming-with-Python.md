@@ -253,7 +253,9 @@ In the list of items in the directory, we can see the test file we just created.
 More information on user defined functions can be found on the Python website [here](https://docs.python.org/3/library/os.html)
 
 ## Example 1. 
-When the latest season of Game of Thrones was about to come out, some friends and I started speculating on what might happen in the season. We thought it could be a fun to come up with a list of possible scenarios and a list of characters and create a grid, kind of like Superbowl Squares. Each grid square would be randomly assigned to a person and as the season progressed, if the scenario happened to the character, the person who had that grid square would get a point:
+When the latest season of Game of Thrones was about to come out, some friends and I started speculating on what might happen in the season. We thought it could be a fun to come up with a list of possible scenarios and a list of characters and create a grid, kind of like Superbowl Squares. Each grid square would be randomly assigned to a person and as the season progressed, if the scenario happened to the character, the person who had that grid square would get a point. To do this, I put together a basic script that would take a list of names and a grid size and randomly assign the grid cells to the users:
+
+
 
 ## 5. Exception Handling
 In the exercises we've worked so far, whenever we've come across an error our program has stopped completely and an error has been displayed. This can be frustrating as sometimes, an error doesn't necessarily mean the rest of the program can't run. Luckily, Python has functionality that allows for errors to be 'caught' and handled accordingly. Below is an example of something called a try...except statement:
