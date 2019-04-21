@@ -325,7 +325,7 @@ Functions can be as simple or complex as needed, and can take in as many argumen
 
 More information on user defined functions can be found on the Python website [here](https://docs.python.org/3/tutorial/controlflow.html#defining-functions)
 
-## Pulling data from a website
+## 7. Pulling data from a website
 Querying a website can be very complex but luckily Python has a module that makes it simple to do a basic query of a website. The module we'll be using is called the 'requests' module, and the primary function we'll use is the 'get' function:
 
 ```
@@ -349,10 +349,10 @@ This displays the HTML representation of the website. This by itself isn't too u
 More information on the 'requests' module can be found [here]
 http://docs.python-requests.org/en/master/user/quickstart/
 
-## Advanced Examples
-This section has a few samples that use the concepts we learned above to create some more complex scripts that could be useful.
+## 8. Advanced Example
+This section has a sample that uses the concepts we learned above to create some more complex scripts that could be useful.
 
-Prior to the class I uploaded a text document with 500 wine reviews to this website. We can use the 'requests' module to download that document and access the data inside, at which point we can do some simple exploration of the data:
+Prior to the class I uploaded a text document with 2000 wine reviews to this website. We can use the 'requests' module to download that document and access the data inside, at which point we can do some simple exploration of the data:
 
 ```
 import requests
@@ -374,7 +374,7 @@ with open('wine_data.txt', 'w') as f:
     f.write(wine_data)
 
 # The data is currently one long string. We could re-read the data by opening the file and using the 'readlines()' function but since we already have the data in 'wine_data' we can use the 'split()' function on the string. The '\n' is a newline character, like a return. Splitting with it will split the data into lines. Before we split into lines, there's an extra newline character at the end of the file that we want to get rid of which we'll use the 'strip()' function to do, which removes a specific character from the start and end of a string.
-wine_data = wind_data.strip('\n')
+wine_data = wine_data.strip('\n')
 wine_data = wine_data.split('\n')
 
 # The first line in this dataset contains the column names, so we want to store that separately
@@ -471,4 +471,8 @@ greek_wineries = query_data(wine_data, headers, 'country', 'Greece', 'winery')
 # Display the results of the query
 print(greek_wineries)
 ```
+
+The scripts above are some basic examples of how Python can be used to pull data from a website, write it to your computer, and provide some statistics about the data. The concepts outlined can be applied to all sorts of programming tasks. The link below contains some other examples of how Python can be used to complete all sorts of other tasks.
+
+https://www.geeksforgeeks.org/python-programming-examples/
 
