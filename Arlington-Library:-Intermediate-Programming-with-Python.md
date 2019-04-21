@@ -252,11 +252,6 @@ In the list of items in the directory, we can see the test file we just created.
 
 More information on user defined functions can be found on the Python website [here](https://docs.python.org/3/library/os.html)
 
-## Example 1. 
-When the latest season of Game of Thrones was about to come out, some friends and I started speculating on what might happen in the season. We thought it could be a fun to come up with a list of possible scenarios and a list of characters and create a grid, kind of like Superbowl Squares. Each grid square would be randomly assigned to a person and as the season progressed, if the scenario happened to the character, the person who had that grid square would get a point. To do this, I put together a basic script that would take a list of names and a grid size and randomly assign the grid cells to the users:
-
-
-
 ## 5. Exception Handling
 In the exercises we've worked so far, whenever we've come across an error our program has stopped completely and an error has been displayed. This can be frustrating as sometimes, an error doesn't necessarily mean the rest of the program can't run. Luckily, Python has functionality that allows for errors to be 'caught' and handled accordingly. Below is an example of something called a try...except statement:
 
@@ -347,6 +342,39 @@ http://docs.python-requests.org/en/master/user/quickstart/
 ## Advanced Examples
 This section has a few samples that use the concepts we learned above to create some more complex scripts that could be useful.
 
-Prior to the class I uploaded a text document with 500 wine reviews to this website. Using a module called 'requests' we can read that text file from the web and write it into a text document. Once 
+Prior to the class I uploaded a text document with 500 wine reviews to this website. We can use the 'requests' module to download that document and access the data inside, at which point we can do some simple exploration of the data:
 
+```
+import requests
 
+# Query the site where the data is stored. In general when accessing external systems, a try statement is needed in case there are any unforseen issues with the external system
+try:
+    response = requests.get('https://raw.githubusercontent.com/jeheidrich/introclass/master/wine_reviews.txt')
+except Exception as e:
+    # If an error occurs, display the error
+    print('Error querying website: ' + str(e))
+    # Since we failed to load the data, there's no point in the script continuing so we use the 'quit' function to terminate the program
+    quit()
+
+# Get the text from the response
+wine_data = response.text
+
+# Write the data to a local file for later use
+with open('wine_data.txt', 'w') as f:
+    f.write(wine_data)
+
+# The data is currently one long string. We could re-read the data by opening the file and using the 'readlines()' function but since we already have the data in 'wine_data' we can use the 'split()' function on the string. The '\n' is a newline character, like a return. Splitting with it will split the data into lines.
+wine_data = wine_data.split('\n')
+
+# The first line in this dataset contains the column names, so we want to store that separately
+headers = wine_data[0].split('|')
+
+print(headers)
+
+# Loop through the rest of the data, starting at 1 instead of zero to skip the header line
+for i in range(1, len(wine_data):
+    # Get the line from the data and split it into a list
+    line = wine_data[i]
+    split_line = line.split('|')
+
+    # 
