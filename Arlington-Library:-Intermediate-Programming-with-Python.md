@@ -363,7 +363,8 @@ wine_data = response.text
 with open('wine_data.txt', 'w') as f:
     f.write(wine_data)
 
-# The data is currently one long string. We could re-read the data by opening the file and using the 'readlines()' function but since we already have the data in 'wine_data' we can use the 'split()' function on the string. The '\n' is a newline character, like a return. Splitting with it will split the data into lines.
+# The data is currently one long string. We could re-read the data by opening the file and using the 'readlines()' function but since we already have the data in 'wine_data' we can use the 'split()' function on the string. The '\n' is a newline character, like a return. Splitting with it will split the data into lines. Before we split into lines, there's an extra newline character at the end of the file that we want to get rid of which we'll use the 'strip()' function to do, which removes a specific character from the start and end of a string.
+wine_data = wind_data.strip('\n')
 wine_data = wine_data.split('\n')
 
 # The first line in this dataset contains the column names, so we want to store that separately
@@ -382,6 +383,7 @@ united_states_count = 0
 for i in range(1, len(wine_data)):
     # Get the line from the data and split it into a list
     line = wine_data[i]
+
     split_line = line.split('|')
 
     # From the headers, we know that the country is the second item (index 1) in the list after the line number:
@@ -389,7 +391,42 @@ for i in range(1, len(wine_data)):
 
     # Check if country is United States
     if country == 'US':
+        # If so, add to our counter
         united_states_count = united_states_count + 1
 
+# Display the total number of wines
 print("Total wines from the US: " + str(united_states_count))
 ```
+
+If we wanted to quickly know which lines were from which country, we could create a dictionary to store that information:
+```
+# Initialize our dictionary
+country_dict = {}
+
+# Loop through the rest of the data, starting at 1 instead of zero to skip the header line
+for i in range(1, len(wine_data)):
+    # Get the line from the data and split it into a list
+    line = wine_data[i]
+
+    split_line = line.split('|')
+
+    # From the headers, we know that the country is the second item (index 1) in the list after the line number:
+    country = split_line[1]
+
+    # Check to see if the country is already a key in the dictionary and if not, add it and add an empty list as it's value
+    if not country in country_dict.keys():
+        country_dict[country] = []
+
+    # Append the row number to the country dictionary entry
+    country_dict[country].append(i)
+
+# Display all of the countries and the number of rows each country has
+for k in country_dict.keys():
+    print(k + ' : ' + str(len(country_dict[k])))
+```
+
+These custom scripts are useful, but there are a lot of similarities between the last two examples. When you start seeing patterns like that in coding, that's a good time to pause and think, 'Is there a way I can generalize this to make my life easier?' In this case, we can write a function that 'queries' the data for us and then just use that function:
+
+```
+def query_data(data, headers, query_column_name, query_column_value, return_column_name):
+    
