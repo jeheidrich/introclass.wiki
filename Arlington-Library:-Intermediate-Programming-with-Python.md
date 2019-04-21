@@ -454,5 +454,11 @@ nz_wine_types = query_data(wine_data, headers, 'country', 'New Zealand', 'variet
 
 # Display the results of the query
 print(nz_wine_types)
+
+# Query the data using our new function
+greek_wineries = query_data(wine_data, headers, 'country', 'Greece', 'winery')
+
+# Display the results of the query
+print(greek_wineries)
 ```
 
