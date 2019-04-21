@@ -370,6 +370,13 @@ wine_data = wine_data.split('\n')
 headers = wine_data[0].split('|')
 
 print(headers)
+```
+
+With the headers displayed, we can think about what kind of information we want to get from the data. A simple first step would be to count the number of wines in the set from the United States:
+
+```
+# Initialize our count variable
+united_states_count = 0
 
 # Loop through the rest of the data, starting at 1 instead of zero to skip the header line
 for i in range(1, len(wine_data):
@@ -377,4 +384,12 @@ for i in range(1, len(wine_data):
     line = wine_data[i]
     split_line = line.split('|')
 
-    # 
+    # From the headers, we know that the country is the second item (index 1) in the list after the line number:
+    country = split_line[1]
+
+    # Check if country is United States
+    if country == 'US':
+        united_states_count = united_states_count + 1
+
+print("Total wines from the US: " + str(united_states_count))
+```
