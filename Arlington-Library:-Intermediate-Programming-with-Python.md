@@ -428,5 +428,31 @@ for k in country_dict.keys():
 These custom scripts are useful, but there are a lot of similarities between the last two examples. When you start seeing patterns like that in coding, that's a good time to pause and think, 'Is there a way I can generalize this to make my life easier?' In this case, we can write a function that 'queries' the data for us and then just use that function:
 
 ```
+# Query a given set of data
 def query_data(data, headers, query_column_name, query_column_value, return_column_name):
-    
+    # Determine the column index of the query column and the return column
+    query_column_idx = headers.index(query_column_name)
+    return_column_idx = headers.index(return_column_name)
+
+    # Initialize our empty return list
+    return_list = []
+
+    # Loop through the data
+    for line in data:
+        split_line = line.split('|')
+        
+        # Check if query column matches the query value
+        if split_line[query_column_idx] == query_column_value:
+            # If query column matches query value, add return column value to the return list
+            return_list.append(split_line[return_column_idx])
+
+    # Return the final list
+    return return_list
+
+# Query the data using our new function
+nz_wine_types = query_data(wine_data, headers, 'country', 'New Zealand', 'variety')
+
+# Display the results of the query
+print(nz_wine_types)
+```
+
