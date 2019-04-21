@@ -36,6 +36,16 @@ Return a random integer N such that a <= N <= b.
 
 As we can see, this documentation shows the number of inputs expected as well as the output of the function. Looking through the rest of documentation we can see all of the other functions in the random module as well as descriptions of their inputs and outputs. 
 
+### 1.1 Optional inputs
+Looking at some other functions on the random page we see sometimes the inputs to the functions are in brackets:
+
+```
+random.randrange(start, stop[, step])
+Return a randomly selected element from range(start, stop, step). This is equivalent to choice(range(start, stop, step)), but doesn’t actually build a range object.
+```
+
+In this case, the 'step' input is optional, and if none is given a default value is used. The default value is one in this case (it's not very well documented on the random site) but in other documentation it should be clear what the default value is in the documentation.
+
 The Python website has documentation for all of it's built in functionality, and in general external modules will have their own documentation to allow users to understand the functionality provided with the module.
 
 ## 2. Lists 
@@ -472,7 +482,9 @@ greek_wineries = query_data(wine_data, headers, 'country', 'Greece', 'winery')
 print(greek_wineries)
 ```
 
-The scripts above are some basic examples of how Python can be used to pull data from a website, write it to your computer, and provide some statistics about the data. The concepts outlined can be applied to all sorts of programming tasks. The link below contains some other examples of how Python can be used to complete all sorts of other tasks.
+The scripts above are some basic examples of how Python can be used to pull data from a website, write it to your computer, and provide some statistics about the data. The concepts outlined can be applied to all sorts of programming tasks. The links below contain some other examples of how Python can be used to complete all sorts of other tasks.
 
 https://www.geeksforgeeks.org/python-programming-examples/
+
+https://www.pythonforbeginners.com/code-snippets-source-code/python-code-examples
 
