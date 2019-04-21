@@ -126,6 +126,16 @@ if 'a' in test_list:
 ```
 This allows us to quickly check whether or not an item is in a list.
 
+Another useful function for lists is the 'index' function. Given a list and a value, the index function will give you the first index of that item in the list:
+
+```
+# Define a list pre-populated with values
+test_list = ['a', 'b', 'c']
+
+# Get the index of 'b' in the list
+print(test_list.index('b'))
+```
+
 Finally, a function that we'll use later is the split function. When called on a string, it splits the string into a list using the given separator. For example, if we have a comma separated string, we can use the code below to split it into a list object:
 
 ```
