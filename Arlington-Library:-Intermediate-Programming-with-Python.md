@@ -379,7 +379,7 @@ With the headers displayed, we can think about what kind of information we want 
 united_states_count = 0
 
 # Loop through the rest of the data, starting at 1 instead of zero to skip the header line
-for i in range(1, len(wine_data):
+for i in range(1, len(wine_data)):
     # Get the line from the data and split it into a list
     line = wine_data[i]
     split_line = line.split('|')
