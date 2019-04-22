@@ -11,6 +11,10 @@ The purpose of this course is to build upon the concepts taught in the intro cou
 
 These sections will contain basic snippets of code and some minor examples to show students how the code might look. At the end of the lesson, we'll go over some more in-depth examples to understand how these concepts can be combined to do some powerful things.
 
+To follow along with the example code, you can use the following site:
+
+[Replit Python](https://repl.it/languages/python3)
+
 ## 1. Python documentation
 We discussed functions briefly in the previous course but they're worth revisiting now that we know a little more. Functions are pieces of code that take in data, called inputs, perform some function, and return data to the user, called outputs. Functions can be recognized by their parentheses and a couple functions we've used so far are:
 
