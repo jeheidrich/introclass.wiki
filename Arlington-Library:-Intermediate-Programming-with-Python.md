@@ -7,6 +7,7 @@ The purpose of this course is to build upon the concepts taught in the intro cou
 * Operating System Functions
 * User Defined Functions
 * Pulling data from websites
+* Advanced Example
 
 These sections will contain basic snippets of code and some minor examples to show students how the code might look. At the end of the lesson, we'll go over some more in-depth examples to understand how these concepts can be combined to do some powerful things.
 
